@@ -6,12 +6,16 @@
 			"description": "Default Uncontrolled Changelist",
 			"files": [
 				"J:/Personal/Dolby_02/Dolby04/Dolby04/MyProject/Content/WwiseAudio/WwiseMultiReferenceAssetLibrary.uasset",
-				"J:/Personal/Dolby_02/Dolby04/Dolby04/MyProject/Content/New_Event.uasset",
 				"J:/Personal/Dolby_02/Dolby04/Dolby04/MyProject/Content/WwiseAudio/DefaultGeometrySurfacePropertiesTable.uasset",
 				"J:/Personal/Dolby_02/Dolby04/Dolby04/MyProject/Content/WwiseAudio/DefaultReverbAssignmentTable.uasset",
 				"J:/Personal/Dolby_02/Dolby04/Dolby04/MyProject/Content/WwiseAudio/InitBank.uasset",
 				"J:/Personal/Dolby_02/Dolby04/Dolby04/MyProject/Content/Test_01.uasset",
-				"J:/Personal/Dolby_02/Dolby04/Dolby04/MyProject/Content/Test_For_Circle.uasset"
+				"J:/Personal/Dolby_02/Dolby04/Dolby04/MyProject/Content/Test_For_Circle.uasset",
+				"J:/Personal/Dolby_02/Dolby04/Dolby04/MyProject/Content/Map/Test_Dolby.umap",
+				"J:/Personal/Dolby_02/Dolby04/Dolby04/MyProject/Content/BP/AudioEmitter.uasset",
+				"J:/Personal/Dolby_02/Dolby04/Dolby04/MyProject/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset",
+				"J:/Personal/Dolby_02/Dolby04/Dolby04/MyProject/Content/BP/AudioMovingPoint.uasset",
+				"J:/Personal/Dolby_02/Dolby04/Dolby04/MyProject/Content/New_Event.uasset"
 			]
 		}
 	]
