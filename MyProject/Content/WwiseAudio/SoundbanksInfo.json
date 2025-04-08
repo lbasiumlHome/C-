@@ -18,7 +18,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{B4F1A3F1-FB64-0941-B0B5-4C46C836226F}",
+    "Hash": "{5A5EA046-D9BA-2DEF-EC64-C5FD7FE07805}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -28,7 +28,7 @@
        "Id": "2317455096",
        "Name": "No_Output",
        "ObjectPath": "\\Audio Devices\\Default Work Unit\\No_Output",
-       "GUID": "{B166B255-E2EF-4E2E-8B59-20006CBF3BDE}",
+       "GUID": "{89B97551-27A1-477A-A787-3B743F6E20C5}",
        "LibName": "No Output",
        "LibId": "11862023"
       },
@@ -36,13 +36,19 @@
        "Id": "3859886410",
        "Name": "System",
        "ObjectPath": "\\Audio Devices\\Default Work Unit\\System",
-       "GUID": "{EF178623-954F-460F-956F-8F0696AECAA6}",
+       "GUID": "{459B886B-2263-44BA-A309-EB215A860446}",
        "LibName": "System",
        "LibId": "11403271"
       }
      ]
     },
     "Busses": [
+     {
+      "Id": "2946485050",
+      "Name": "Dolby_Total",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Dolby_Total",
+      "GUID": "{886A7001-B351-49E5-91E4-B4C1E99569D8}"
+     },
      {
       "Id": "3803692087",
       "Name": "Master Audio Bus",
@@ -52,17 +58,17 @@
     ]
    },
    {
-    "Id": "4072029455",
+    "Id": "3157003241",
     "Type": "User",
-    "GUID": "{5E9B477A-6F02-4D41-937C-AD159B33882D}",
+    "GUID": "{94E985E5-D646-435E-BAF6-68B831F16BD0}",
     "Language": "SFX",
-    "Hash": "{18162538-4A99-0850-3281-F94AF759509F}",
-    "ObjectPath": "\\SoundBanks\\Default Work Unit\\New_SoundBank",
-    "ShortName": "New_SoundBank",
-    "Path": "New_SoundBank.bnk",
+    "Hash": "{3A222A0F-3592-A4E7-D53C-E25ECB71B215}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Test",
+    "ShortName": "Test",
+    "Path": "Test.bnk",
     "Media": [
      {
-      "Id": "693641325",
+      "Id": "368586375",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
@@ -72,22 +78,36 @@
     ],
     "Events": [
      {
-      "Id": "3050945240",
-      "Name": "New_Event",
-      "ObjectPath": "\\Events\\Default Work Unit\\New_Event",
-      "GUID": "{AF0BFD3B-9131-485E-A991-C72AAA4DA62E}",
+      "Id": "3020476437",
+      "Name": "Test_01",
+      "ObjectPath": "\\Events\\Default Work Unit\\Test_01",
+      "GUID": "{9A5FCC65-060A-49E4-A5BA-2904BC823794}",
+      "MaxAttenuation": "3000",
       "DurationType": "OneShot",
       "DurationMin": "0.66583335",
       "DurationMax": "0.66583335",
       "MediaRefs": [
        {
-        "Id": "693641325"
+        "Id": "368586375"
+       }
+      ]
+     },
+     {
+      "Id": "571290504",
+      "Name": "Test_For_Circle",
+      "ObjectPath": "\\Events\\Default Work Unit\\Test_For_Circle",
+      "GUID": "{E01B2A36-873D-498B-BE7C-CF08BD31945D}",
+      "MaxAttenuation": "3000",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "368586375"
        }
       ]
      }
     ]
    }
   ],
-  "FileHash": "{94690B47-C5EC-F227-E896-F645BBD1ACC7}"
+  "FileHash": "{8C702BE2-5666-D9C9-9824-BF7E6CDFE08B}"
  }
 }

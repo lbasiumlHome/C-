@@ -55,17 +55,12 @@
 									<PointList>
 										<Point>
 											<XPos>0</XPos>
-											<YPos>100</YPos>
+											<YPos>30</YPos>
 											<Flags>5</Flags>
 										</Point>
 										<Point>
-											<XPos>0.00199999999999999</XPos>
-											<YPos>0</YPos>
-											<Flags>0</Flags>
-										</Point>
-										<Point>
 											<XPos>3000</XPos>
-											<YPos>0</YPos>
+											<YPos>30</YPos>
 											<Flags>37</Flags>
 										</Point>
 									</PointList>
@@ -131,7 +126,7 @@
 											<Flags>5</Flags>
 										</Point>
 										<Point>
-											<XPos>2999.99800000001</XPos>
+											<XPos>2999.999</XPos>
 											<YPos>0</YPos>
 											<Flags>0</Flags>
 										</Point>
@@ -169,8 +164,8 @@
 											<Flags>5</Flags>
 										</Point>
 										<Point>
-											<XPos>2999.9985</XPos>
-											<YPos>100</YPos>
+											<XPos>941.91623</XPos>
+											<YPos>0</YPos>
 											<Flags>0</Flags>
 										</Point>
 										<Point>

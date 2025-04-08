@@ -1,0 +1,7 @@
+Event	ID	Name			Wwise Object Path	Notes
+	571290504	Test_For_Circle			\Default Work Unit\Test_For_Circle	
+	3020476437	Test_01			\Default Work Unit\Test_01	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	368586375	Sound_Test_Numbering_01	J:\Personal\Dolby_02\Dolby04\Dolby04\MyProject\MyProject_WwiseProject\.cache\B6\{B601A3C4-FB69-9F66-B08D-9CD0C7B1B9BF}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Test_01\Sound_Test_Numbering_01		127936
+

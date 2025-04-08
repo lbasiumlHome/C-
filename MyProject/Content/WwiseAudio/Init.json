@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{B4F1A3F1-FB64-0941-B0B5-4C46C836226F}",
+    "Hash": "{5A5EA046-D9BA-2DEF-EC64-C5FD7FE07805}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -20,7 +20,7 @@
        "Id": "2317455096",
        "Name": "No_Output",
        "ObjectPath": "\\Audio Devices\\Default Work Unit\\No_Output",
-       "GUID": "{B166B255-E2EF-4E2E-8B59-20006CBF3BDE}",
+       "GUID": "{89B97551-27A1-477A-A787-3B743F6E20C5}",
        "LibName": "No Output",
        "LibId": "11862023"
       },
@@ -28,13 +28,19 @@
        "Id": "3859886410",
        "Name": "System",
        "ObjectPath": "\\Audio Devices\\Default Work Unit\\System",
-       "GUID": "{EF178623-954F-460F-956F-8F0696AECAA6}",
+       "GUID": "{459B886B-2263-44BA-A309-EB215A860446}",
        "LibName": "System",
        "LibId": "11403271"
       }
      ]
     },
     "Busses": [
+     {
+      "Id": "2946485050",
+      "Name": "Dolby_Total",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Dolby_Total",
+      "GUID": "{886A7001-B351-49E5-91E4-B4C1E99569D8}"
+     },
      {
       "Id": "3803692087",
       "Name": "Master Audio Bus",
@@ -44,6 +50,6 @@
     ]
    }
   ],
-  "FileHash": "{F89C1295-7F61-ADC3-F296-6B47036895D8}"
+  "FileHash": "{E88B3509-461D-F798-5283-2B0DBFA70659}"
  }
 }

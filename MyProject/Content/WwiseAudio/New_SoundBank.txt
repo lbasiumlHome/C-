@@ -1,6 +1,0 @@
-Event	ID	Name			Wwise Object Path	Notes
-	3050945240	New_Event			\Default Work Unit\New_Event	
-
-In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
-	693641325	Sound_Test_Numbering_01	J:\Personal\Dolby_02\Dolby04\Dolby04\MyProject\MyProject_WwiseProject\.cache\B6\{B601A3C4-FB69-9F66-B08D-9CD0C7B1B9BF}.wem		\Actor-Mixer Hierarchy\Default Work Unit\New Random Container\Sound_Test_Numbering_01		127936
-
