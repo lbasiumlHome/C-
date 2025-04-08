@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ProjectInfo>
+	<Project Name="MyProject_WwiseProject" GUID="{CEF20BF6-B07E-4901-8A6C-389B38765898}" Generator="2024.1.3.8749"/>
+	<CacheRoot>../../MyProject_WwiseProject/.cache</CacheRoot>
+	<Platforms>
+		<Platform Name="Windows" GUID="{EB518B16-4B8E-4F00-B81A-51FBFF75C92E}" BasePlatform="Windows" BasePlatformGUID="{6E0CB257-C6C8-4C5C-8366-2740DFC441EB}" Path="."/>
+	</Platforms>
+	<Languages>
+		<Language Name="English(US)" Id="684519430" GUID="{C335BF7E-B849-4FBF-A4AB-EDD2BDFA0F13}" Default="true" UseAsStandIn="true"/>
+	</Languages>
+	<FileHash>{D2639520-869F-ECC8-D9C5-C1F75440299E}</FileHash>
+</ProjectInfo>

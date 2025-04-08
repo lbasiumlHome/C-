@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{BFD825F8-136B-473D-B209-290E74627945}" SchemaVersion="123">
 	<SoundBanks>
-		<WorkUnit Name="Default Work Unit" ID="{BFD825F8-136B-473D-B209-290E74627945}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{BFD825F8-136B-473D-B209-290E74627945}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="New_SoundBank" ID="{5E9B477A-6F02-4D41-937C-AD159B33882D}">
+					<ObjectInclusionList>
+						<ObjectRef Name="Default Work Unit" ID="{C6D87646-1BFB-44E0-84A2-4B32E3FB22D7}" WorkUnitID="{C6D87646-1BFB-44E0-84A2-4B32E3FB22D7}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
 	</SoundBanks>
 </WwiseDocument>

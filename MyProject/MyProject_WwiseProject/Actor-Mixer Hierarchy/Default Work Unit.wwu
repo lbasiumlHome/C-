@@ -1,6 +1,43 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{5BB5C83D-5B61-424E-A563-A24AF406FBA1}" SchemaVersion="123">
 	<AudioObjects>
-		<WorkUnit Name="Default Work Unit" ID="{5BB5C83D-5B61-424E-A563-A24AF406FBA1}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{5BB5C83D-5B61-424E-A563-A24AF406FBA1}" PersistMode="Standalone">
+			<ChildrenList>
+				<RandomSequenceContainer Name="New Random Container" ID="{BDC88A9E-6D32-4C24-9A77-4AFCC2C6C5BD}" ShortID="822722251">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E121E2B2-B476-4DEF-B9AD-E7BBFA4F5AA9}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{850D5BD2-5CBF-42CC-AFFC-559C763BE1B4}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Sound_Test_Numbering_01" ID="{504D7A03-2FA1-4F3B-B4B0-05286535D2DC}" ShortID="487609041">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E121E2B2-B476-4DEF-B9AD-E7BBFA4F5AA9}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{850D5BD2-5CBF-42CC-AFFC-559C763BE1B4}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Sound_Test_Numbering_01" ID="{C7535CFF-859B-43E0-B141-57E6AC86C469}">
+									<Language>SFX</Language>
+									<AudioFile>Sound_Test_Numbering_01.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="693641325"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Sound_Test_Numbering_01" ID="{C7535CFF-859B-43E0-B141-57E6AC86C469}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+			</ChildrenList>
+		</WorkUnit>
 	</AudioObjects>
 </WwiseDocument>
