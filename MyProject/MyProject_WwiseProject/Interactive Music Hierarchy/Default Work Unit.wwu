@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WwiseDocument Type="WorkUnit" ID="{313CFF53-ED41-4795-94AD-A9C9C48904F8}" SchemaVersion="123">
+<WwiseDocument Type="WorkUnit" ID="{C12404EC-9E72-42BA-92AA-0B6D7544B783}" SchemaVersion="123">
 	<InteractiveMusic>
-		<WorkUnit Name="Default Work Unit" ID="{313CFF53-ED41-4795-94AD-A9C9C48904F8}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{C12404EC-9E72-42BA-92AA-0B6D7544B783}" PersistMode="Standalone"/>
 	</InteractiveMusic>
 </WwiseDocument>

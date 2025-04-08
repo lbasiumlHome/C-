@@ -1,14 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WwiseDocument Type="WorkUnit" ID="{850D5BD2-5CBF-42CC-AFFC-559C763BE1B4}" SchemaVersion="123">
+<WwiseDocument Type="WorkUnit" ID="{8DF4AE32-A9BE-484A-A7E5-0F5491D60AD5}" SchemaVersion="123">
 	<Busses>
-		<WorkUnit Name="Default Work Unit" ID="{850D5BD2-5CBF-42CC-AFFC-559C763BE1B4}" PersistMode="Standalone">
+		<WorkUnit Name="Default Work Unit" ID="{8DF4AE32-A9BE-484A-A7E5-0F5491D60AD5}" PersistMode="Standalone">
 			<ChildrenList>
 				<Bus Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}">
 					<ReferenceList>
 						<Reference Name="AudioDevice" PluginName="System" CompanyID="0" PluginID="174" PluginType="7">
-							<ObjectRef Name="System" ID="{EF178623-954F-460F-956F-8F0696AECAA6}" WorkUnitID="{092E5F01-5C36-429E-8946-9E37972E718E}"/>
+							<ObjectRef Name="System" ID="{459B886B-2263-44BA-A309-EB215A860446}" WorkUnitID="{C5B8466D-7F27-4168-8509-5771DB4ACB83}"/>
 						</Reference>
 					</ReferenceList>
+					<ChildrenList>
+						<Bus Name="Dolby_Total" ID="{886A7001-B351-49E5-91E4-B4C1E99569D8}"/>
+					</ChildrenList>
 				</Bus>
 			</ChildrenList>
 		</WorkUnit>

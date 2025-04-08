@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WwiseDocument Type="WorkUnit" ID="{E121E2B2-B476-4DEF-B9AD-E7BBFA4F5AA9}" SchemaVersion="123">
+<WwiseDocument Type="WorkUnit" ID="{A637AAED-D2FA-4E5C-87C3-7AA702CC3F78}" SchemaVersion="123">
 	<Conversions>
-		<WorkUnit Name="Default Work Unit" ID="{E121E2B2-B476-4DEF-B9AD-E7BBFA4F5AA9}" PersistMode="Standalone">
+		<WorkUnit Name="Default Work Unit" ID="{A637AAED-D2FA-4E5C-87C3-7AA702CC3F78}" PersistMode="Standalone">
 			<ChildrenList>
 				<Conversion Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}">
 					<PropertyList>
@@ -33,7 +33,7 @@
 					</PropertyList>
 					<ConversionPluginInfoList>
 						<ConversionPluginInfo Platform="Windows">
-							<ConversionPlugin Name="" ID="{9DC9CE0D-84A2-4615-A1F5-3A9873AAA6E6}" PluginName="PCM" CompanyID="0" PluginID="1"/>
+							<ConversionPlugin Name="" ID="{516025CE-155C-4F47-BAE2-D29041871006}" PluginName="PCM" CompanyID="0" PluginID="1"/>
 						</ConversionPluginInfo>
 					</ConversionPluginInfoList>
 				</Conversion>

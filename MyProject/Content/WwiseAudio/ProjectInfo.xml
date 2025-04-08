@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ProjectInfo>
-	<Project Name="MyProject_WwiseProject" GUID="{CEF20BF6-B07E-4901-8A6C-389B38765898}" Generator="2024.1.3.8749"/>
+	<Project Name="Dolby_01" GUID="{6DA977F4-6D7A-45D3-B43D-743DA7900873}" Generator="2024.1.3.8749"/>
 	<CacheRoot>../../MyProject_WwiseProject/.cache</CacheRoot>
 	<Platforms>
-		<Platform Name="Windows" GUID="{EB518B16-4B8E-4F00-B81A-51FBFF75C92E}" BasePlatform="Windows" BasePlatformGUID="{6E0CB257-C6C8-4C5C-8366-2740DFC441EB}" Path="."/>
+		<Platform Name="Windows" GUID="{14515A09-4F3D-4C63-9B30-7C494526360E}" BasePlatform="Windows" BasePlatformGUID="{6E0CB257-C6C8-4C5C-8366-2740DFC441EB}" Path="../../MyProject_WwiseProject/GeneratedSoundBanks/Windows"/>
 	</Platforms>
 	<Languages>
-		<Language Name="English(US)" Id="684519430" GUID="{C335BF7E-B849-4FBF-A4AB-EDD2BDFA0F13}" Default="true" UseAsStandIn="true"/>
+		<Language Name="English(US)" Id="684519430" GUID="{69C36ACD-7468-4699-AA20-3CA394DE87CF}" Default="true" UseAsStandIn="true"/>
 	</Languages>
-	<FileHash>{D2639520-869F-ECC8-D9C5-C1F75440299E}</FileHash>
+	<FileHash>{6773F074-021B-CC7A-AD41-291520B7039E}</FileHash>
 </ProjectInfo>

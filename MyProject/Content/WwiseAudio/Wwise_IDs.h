@@ -13,17 +13,19 @@ namespace AK
 {
     namespace EVENTS
     {
-        static const AkUniqueID NEW_EVENT = 3050945240U;
+        static const AkUniqueID TEST_01 = 3020476437U;
+        static const AkUniqueID TEST_FOR_CIRCLE = 571290504U;
     } // namespace EVENTS
 
     namespace BANKS
     {
         static const AkUniqueID INIT = 1355168291U;
-        static const AkUniqueID NEW_SOUNDBANK = 4072029455U;
+        static const AkUniqueID TEST = 3157003241U;
     } // namespace BANKS
 
     namespace BUSSES
     {
+        static const AkUniqueID DOLBY_TOTAL = 2946485050U;
         static const AkUniqueID MASTER_AUDIO_BUS = 3803692087U;
     } // namespace BUSSES
 

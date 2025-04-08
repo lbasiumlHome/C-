@@ -1,0 +1,63 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "154",
+  "SoundBanks": [
+   {
+    "Id": "3157003241",
+    "Type": "User",
+    "GUID": "{94E985E5-D646-435E-BAF6-68B831F16BD0}",
+    "Language": "SFX",
+    "Hash": "{4415082A-A9C1-B65F-298E-56328903EEF2}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Test",
+    "ShortName": "Test",
+    "Path": "Test.bnk",
+    "Media": [
+     {
+      "Id": "368586375",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Sound_Test_Numbering_01.wav",
+      "CachePath": "B6/{B601A3C4-FB69-9F66-B08D-9CD0C7B1B9BF}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3020476437",
+      "Name": "Test_01",
+      "ObjectPath": "\\Events\\Default Work Unit\\Test_01",
+      "GUID": "{9A5FCC65-060A-49E4-A5BA-2904BC823794}",
+      "MaxAttenuation": "3000",
+      "DurationType": "OneShot",
+      "DurationMin": "0.66583335",
+      "DurationMax": "0.66583335",
+      "MediaRefs": [
+       {
+        "Id": "368586375"
+       }
+      ]
+     },
+     {
+      "Id": "571290504",
+      "Name": "Test_For_Circle",
+      "ObjectPath": "\\Events\\Default Work Unit\\Test_For_Circle",
+      "GUID": "{E01B2A36-873D-498B-BE7C-CF08BD31945D}",
+      "MaxAttenuation": "3000",
+      "DurationType": "OneShot",
+      "DurationMin": "0.66583335",
+      "DurationMax": "0.66583335",
+      "MediaRefs": [
+       {
+        "Id": "368586375"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{2D72D4DF-AFAD-FF6B-47AA-CD73E6AB60B3}"
+ }
+}

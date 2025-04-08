@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="154">
+	<RootPaths>
+		<ProjectRoot>../..</ProjectRoot>
+		<SourceFilesRoot>../../.cache</SourceFilesRoot>
+		<SoundBanksRoot>.</SoundBanksRoot>
+		<ExternalSourcesInputFile></ExternalSourcesInputFile>
+		<ExternalSourcesOutputRoot>.</ExternalSourcesOutputRoot>
+	</RootPaths>
+	<DialogueEvents/>
+	<SoundBanks>
+		<SoundBank Id="1355168291" Type="User" GUID="{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}" Language="SFX" Hash="{5A5EA046-D9BA-2DEF-EC64-C5FD7FE07805}">
+			<ObjectPath>Init</ObjectPath>
+			<ShortName>Init</ShortName>
+			<Path>Init.bnk</Path>
+			<Plugins>
+				<AudioDevices>
+					<Plugin Id="2317455096" Name="No_Output" ObjectPath="\Audio Devices\Default Work Unit\No_Output" GUID="{89B97551-27A1-477A-A787-3B743F6E20C5}" LibName="No Output" LibId="11862023"/>
+					<Plugin Id="3859886410" Name="System" ObjectPath="\Audio Devices\Default Work Unit\System" GUID="{459B886B-2263-44BA-A309-EB215A860446}" LibName="System" LibId="11403271"/>
+				</AudioDevices>
+			</Plugins>
+			<Busses>
+				<Bus Id="2946485050" Name="Dolby_Total" ObjectPath="\Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\Dolby_Total" GUID="{886A7001-B351-49E5-91E4-B4C1E99569D8}"/>
+				<Bus Id="3803692087" Name="Master Audio Bus" ObjectPath="\Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus" GUID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}"/>
+			</Busses>
+		</SoundBank>
+		<SoundBank Id="3157003241" Type="User" GUID="{94E985E5-D646-435E-BAF6-68B831F16BD0}" Language="SFX" Hash="{4415082A-A9C1-B65F-298E-56328903EEF2}">
+			<ObjectPath>\SoundBanks\Default Work Unit\Test</ObjectPath>
+			<ShortName>Test</ShortName>
+			<Path>Test.bnk</Path>
+			<Media>
+				<File Id="368586375" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Sound_Test_Numbering_01.wav</ShortName>
+					<CachePath>B6/{B601A3C4-FB69-9F66-B08D-9CD0C7B1B9BF}.wem</CachePath>
+				</File>
+			</Media>
+			<Events>
+				<Event Id="3020476437" Name="Test_01" ObjectPath="\Events\Default Work Unit\Test_01" GUID="{9A5FCC65-060A-49E4-A5BA-2904BC823794}" MaxAttenuation="3000" DurationType="OneShot" DurationMin="0.66583335" DurationMax="0.66583335">
+					<MediaRefs>
+						<MediaRef Id="368586375"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="571290504" Name="Test_For_Circle" ObjectPath="\Events\Default Work Unit\Test_For_Circle" GUID="{E01B2A36-873D-498B-BE7C-CF08BD31945D}" MaxAttenuation="3000" DurationType="OneShot" DurationMin="0.66583335" DurationMax="0.66583335">
+					<MediaRefs>
+						<MediaRef Id="368586375"/>
+					</MediaRefs>
+				</Event>
+			</Events>
+		</SoundBank>
+	</SoundBanks>
+	<FileHash>{4FD3E957-5806-5D3B-AE51-C50A96AF425D}</FileHash>
+</SoundBanksInfo>

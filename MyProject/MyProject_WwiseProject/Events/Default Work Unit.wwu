@@ -1,14 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WwiseDocument Type="WorkUnit" ID="{C6D87646-1BFB-44E0-84A2-4B32E3FB22D7}" SchemaVersion="123">
+<WwiseDocument Type="WorkUnit" ID="{BA66295B-B7AB-443C-A281-4E07E666AAB5}" SchemaVersion="123">
 	<Events>
-		<WorkUnit Name="Default Work Unit" ID="{C6D87646-1BFB-44E0-84A2-4B32E3FB22D7}" PersistMode="Standalone">
+		<WorkUnit Name="Default Work Unit" ID="{BA66295B-B7AB-443C-A281-4E07E666AAB5}" PersistMode="Standalone">
 			<ChildrenList>
-				<Event Name="New_Event" ID="{AF0BFD3B-9131-485E-A991-C72AAA4DA62E}">
+				<Event Name="Test_01" ID="{9A5FCC65-060A-49E4-A5BA-2904BC823794}">
 					<ChildrenList>
-						<Action Name="" ID="{A5813094-D562-4FEA-9A93-D12C783091CE}" ShortID="422013487">
+						<Action Name="" ID="{F8B7BCA7-176C-4B5D-8713-1FAB83CA4D3A}" ShortID="210638640">
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="New Random Container" ID="{BDC88A9E-6D32-4C24-9A77-4AFCC2C6C5BD}" WorkUnitID="{5BB5C83D-5B61-424E-A563-A24AF406FBA1}"/>
+									<ObjectRef Name="Test_01" ID="{6D36B80C-924B-47CA-9C8A-B4720F63CFCC}" WorkUnitID="{5B443A29-5340-4BE6-A73F-790B11AE3DDD}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Test_For_Circle" ID="{E01B2A36-873D-498B-BE7C-CF08BD31945D}">
+					<ChildrenList>
+						<Action Name="" ID="{985E97DD-3FA1-4474-AA47-87885BFCDBC8}" ShortID="1025648641">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Test_02" ID="{5A1DDE47-D964-4BD1-A062-168BC3320905}" WorkUnitID="{5B443A29-5340-4BE6-A73F-790B11AE3DDD}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
