@@ -12330,3 +12330,919 @@ Script call stack:
 [2025.04.09-09.07.14:793][475]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=41
 [2025.04.09-09.07.14:806][475]LogUObjectHash: Compacting FUObjectHashTables data took   1.48ms
 [2025.04.09-09.07.14:846][476]LogPlayLevel: Display: Destroying online subsystem :Context_50
+[2025.04.09-09.08.56:439][621]LogUObjectHash: Compacting FUObjectHashTables data took   1.25ms
+[2025.04.09-09.08.57:770][680]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.09-09.08.57:830][680]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter] ([2] browsable assets)...
+[2025.04.09-09.08.57:863][680]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter]
+[2025.04.09-09.08.57:863][680]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter]
+[2025.04.09-09.08.57:919][680]LogSavePackage: Moving output files for package: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter
+[2025.04.09-09.08.57:919][680]LogSavePackage: Moving '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Saved/BP_ThirdPersonCharacter0C361BA148D4444B7D66148B1D482C95.tmp' to '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset'
+[2025.04.09-09.08.57:926][680]LogFileHelpers: InternalPromptForCheckoutAndSave took 155.914 ms (total: 3.71 sec)
+[2025.04.09-09.08.57:979][680]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.09-09.08.57:979][680]LogContentValidation: Enabled validators:
+[2025.04.09-09.08.57:979][680]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.09-09.08.57:979][680]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.09-09.08.57:979][680]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.09-09.08.57:979][680]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.09-09.08.57:979][680]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.09-09.08.57:979][680]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.09-09.08.57:979][680]AssetCheck: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter Validating asset
+[2025.04.09-09.09.01:126][830]LogContentBundle: [Dolby_Test(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.04.09-09.09.01:127][830]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' started...
+[2025.04.09-09.09.01:133][830]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' took 6.302 ms (total: 271.833 ms)
+[2025.04.09-09.09.01:133][830]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.09-09.09.01:154][830]LogPlayLevel: Creating play world package: /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-09.09.01:165][830]LogPlayLevel: PIE: StaticDuplicateObject took: (0.010887s)
+[2025.04.09-09.09.01:165][830]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Map/Dolby_Test.Dolby_Test to /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test (0.010931s)
+[2025.04.09-09.09.01:181][830]LogUObjectHash: Compacting FUObjectHashTables data took   0.97ms
+[2025.04.09-09.09.01:185][830]LogChaosDD: Creating Chaos Debug Draw Scene for world Dolby_Test
+[2025.04.09-09.09.01:186][830]LogWorldPartition: ULevel::OnLevelLoaded(Dolby_Test)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.04.09-09.09.01:186][830]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.04.09-09.09.01:186][830]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.04.09-09.09.01:186][830]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.04.09-09.09.01:193][830]LogWorldPartition: Display: WorldPartition initialize took 6.819 ms (total: 889.137 ms)
+[2025.04.09-09.09.01:193][830]LogPlayLevel: PIE: World Init took: (0.008180s)
+[2025.04.09-09.09.01:194][830]LogAudio: Display: Creating Audio Device:                 Id: 42, Scope: Unique, Realtime: True
+[2025.04.09-09.09.01:194][830]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.09-09.09.01:194][830]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.09-09.09.01:194][830]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.09-09.09.01:194][830]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.09-09.09.01:194][830]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.09-09.09.01:194][830]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.09-09.09.01:194][830]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.09-09.09.01:194][830]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.09-09.09.01:194][830]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.09-09.09.01:194][830]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.09-09.09.01:194][830]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.09-09.09.01:196][830]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.09-09.09.01:256][830]LogAudioMixer: Display: Using Audio Hardware Device 스피커(2- Sound BlasterX G5)
+[2025.04.09-09.09.01:257][830]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.09-09.09.01:257][830]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.09-09.09.01:257][830]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.09-09.09.01:258][830]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=42
+[2025.04.09-09.09.01:258][830]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=42
+[2025.04.09-09.09.01:260][830]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=42
+[2025.04.09-09.09.01:260][830]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=42
+[2025.04.09-09.09.01:260][830]LogInit: FAudioDevice initialized with ID 42.
+[2025.04.09-09.09.01:260][830]LogAudio: Display: Audio Device (ID: 42) registered with world 'Dolby_Test'.
+[2025.04.09-09.09.01:260][830]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 42
+[2025.04.09-09.09.01:262][830]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.04.09-09.09.01:263][830]LogWorld: Bringing World /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test up for play (max tick rate 0) at 2025.04.09-18.09.01
+[2025.04.09-09.09.01:264][830]LogWorld: Bringing up level for play took: 0.001133
+[2025.04.09-09.09.01:266][830]LogOnline: OSS: Created online subsystem instance for: :Context_51
+[2025.04.09-09.09.01:272][830]LogStreaming: Display: FlushAsyncLoading(3995,3994,3993,3992,3991,3990,3989,3988,3987,3986,3985,3984,3983,3982,3981,3980,3979,3978,3977,3976,3975,3974,3973,3972,3971,3970,3969,3968,3967,3966,3965,3964,3963,3962,3961,3960,3959,3958,3957,3956,3951,3952,3953,3954,3955,3937,3938,3939,3940,3941,3942,3943,3944,3945,3946,3947,3948,3949,3950,3935,3936,3931,3932,3933,3934,3930,3928,3929,3922,3923,3924,3925,3926,3927,3917,3918,3919,3920,3921): 79 QueuedPackages, 0 AsyncPackages
+[2025.04.09-09.09.01:404][830]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-09.09.01:406][830]PIE: Server logged in
+[2025.04.09-09.09.01:406][830]PIE: Play in editor total start time 0.28 seconds.
+[2025.04.09-09.09.02:022][861]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] Circle Start
+[2025.04.09-09.09.09:467][272]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-09.09.09:534][274]LogStreaming: Display: UWorld::AddToWorld: updating components for /Memory/UEDPIE_0_0D2ABH22JPY0MJMML7D84G3Q9 took (less than) 20.74 ms
+[2025.04.09-09.09.13:375][482]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-09.09.13:375][482]LogWorld: BeginTearingDown for /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-09.09.13:382][482]LogWorld: UWorld::CleanupWorld for Dolby_Test, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-09.09.13:383][482]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.09.13:383][482]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test
+[2025.04.09-09.09.13:388][482]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.09-09.09.13:393][482]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.09.13:418][482]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.04.09-09.09.13:419][482]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 42
+[2025.04.09-09.09.13:419][482]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=42
+[2025.04.09-09.09.13:421][482]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=42
+[2025.04.09-09.09.13:427][482]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-09.09.13:436][482]LogUObjectHash: Compacting FUObjectHashTables data took   1.19ms
+[2025.04.09-09.09.13:480][483]LogPlayLevel: Display: Destroying online subsystem :Context_51
+[2025.04.09-09.09.51:439][731]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2402.399170
+[2025.04.09-09.09.52:440][734]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.04.09-09.09.52:440][734]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2403.066162, Update Interval: 303.213593
+[2025.04.09-09.10.35:743][713]LogUObjectHash: Compacting FUObjectHashTables data took   0.96ms
+[2025.04.09-09.10.36:853][757]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.09-09.10.36:912][757]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter] ([2] browsable assets)...
+[2025.04.09-09.10.36:945][757]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter]
+[2025.04.09-09.10.36:945][757]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter]
+[2025.04.09-09.10.36:999][757]LogSavePackage: Moving output files for package: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter
+[2025.04.09-09.10.37:000][757]LogSavePackage: Moving '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Saved/BP_ThirdPersonCharacterF29F40B546D761E908697EB314CA8D29.tmp' to '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset'
+[2025.04.09-09.10.37:008][757]LogFileHelpers: InternalPromptForCheckoutAndSave took 154.569 ms (total: 3.86 sec)
+[2025.04.09-09.10.37:061][757]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.09-09.10.37:061][757]LogContentValidation: Enabled validators:
+[2025.04.09-09.10.37:061][757]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.09-09.10.37:061][757]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.09-09.10.37:061][757]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.09-09.10.37:061][757]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.09-09.10.37:061][757]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.09-09.10.37:061][757]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.09-09.10.37:061][757]AssetCheck: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter Validating asset
+[2025.04.09-09.12.38:849][717]LogUObjectHash: Compacting FUObjectHashTables data took   1.15ms
+[2025.04.09-09.12.46:819][970]LogContentBundle: [Dolby_Test(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.04.09-09.12.46:819][970]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' started...
+[2025.04.09-09.12.46:825][970]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' took 6.293 ms (total: 278.127 ms)
+[2025.04.09-09.12.46:825][970]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.09-09.12.46:825][970]LogPlayLevel: Creating play world package: /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-09.12.46:835][970]LogPlayLevel: PIE: StaticDuplicateObject took: (0.009473s)
+[2025.04.09-09.12.46:835][970]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Map/Dolby_Test.Dolby_Test to /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test (0.009505s)
+[2025.04.09-09.12.46:857][970]LogUObjectHash: Compacting FUObjectHashTables data took   1.02ms
+[2025.04.09-09.12.46:862][970]LogChaosDD: Creating Chaos Debug Draw Scene for world Dolby_Test
+[2025.04.09-09.12.46:864][970]LogWorldPartition: ULevel::OnLevelLoaded(Dolby_Test)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.04.09-09.12.46:864][970]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.04.09-09.12.46:864][970]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.04.09-09.12.46:864][970]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.04.09-09.12.46:870][970]LogWorldPartition: Display: WorldPartition initialize took 6.846 ms (total: 895.983 ms)
+[2025.04.09-09.12.46:870][970]LogPlayLevel: PIE: World Init took: (0.008322s)
+[2025.04.09-09.12.46:871][970]LogAudio: Display: Creating Audio Device:                 Id: 43, Scope: Unique, Realtime: True
+[2025.04.09-09.12.46:871][970]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.09-09.12.46:871][970]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.09-09.12.46:871][970]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.09-09.12.46:871][970]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.09-09.12.46:871][970]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.09-09.12.46:871][970]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.09-09.12.46:871][970]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.09-09.12.46:871][970]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.09-09.12.46:871][970]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.09-09.12.46:871][970]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.09-09.12.46:871][970]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.09-09.12.46:873][970]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.09-09.12.46:933][970]LogAudioMixer: Display: Using Audio Hardware Device 스피커(2- Sound BlasterX G5)
+[2025.04.09-09.12.46:933][970]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.09-09.12.46:933][970]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.09-09.12.46:933][970]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.09-09.12.46:934][970]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=43
+[2025.04.09-09.12.46:934][970]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=43
+[2025.04.09-09.12.46:936][970]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=43
+[2025.04.09-09.12.46:936][970]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=43
+[2025.04.09-09.12.46:936][970]LogInit: FAudioDevice initialized with ID 43.
+[2025.04.09-09.12.46:936][970]LogAudio: Display: Audio Device (ID: 43) registered with world 'Dolby_Test'.
+[2025.04.09-09.12.46:936][970]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 43
+[2025.04.09-09.12.46:939][970]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.04.09-09.12.46:941][970]LogWorld: Bringing World /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test up for play (max tick rate 0) at 2025.04.09-18.12.46
+[2025.04.09-09.12.46:941][970]LogWorld: Bringing up level for play took: 0.001809
+[2025.04.09-09.12.46:944][970]LogOnline: OSS: Created online subsystem instance for: :Context_52
+[2025.04.09-09.12.46:950][970]LogStreaming: Display: FlushAsyncLoading(4076,4075,4074,4073,4072,4071,4070,4069,4068,4067,4066,4065,4064,4063,4062,4061,4060,4059,4058,4057,4056,4055,4054,4053,4052,4051,4050,4049,4048,4047,4046,4045,4044,4043,4042,4041,4040,4039,4038,4037,4035,4036,4034,4028,4029,4030,4031,4032,4033,4026,4027,4012,4013,4014,4015,4016,4017,4018,4019,4020,4021,4022,4023,4024,4025,4008,4009,4010,4011,4003,4004,4005,4006,4007,3998,3999,4000,4001,4002): 79 QueuedPackages, 0 AsyncPackages
+[2025.04.09-09.12.47:088][970]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-09.12.47:089][970]PIE: Server logged in
+[2025.04.09-09.12.47:090][970]PIE: Play in editor total start time 0.272 seconds.
+[2025.04.09-09.12.47:770][991]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] Circle Start
+[2025.04.09-09.12.51:540][142]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1100.0
+[2025.04.09-09.12.51:710][149]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1200.0
+[2025.04.09-09.12.51:910][157]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1300.0
+[2025.04.09-09.12.52:063][163]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1400.0
+[2025.04.09-09.12.52:242][170]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1500.0
+[2025.04.09-09.12.52:398][176]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1600.0
+[2025.04.09-09.12.52:550][182]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1700.0
+[2025.04.09-09.12.52:741][189]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1800.0
+[2025.04.09-09.12.52:924][196]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1900.0
+[2025.04.09-09.12.53:081][202]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 2000.0
+[2025.04.09-09.12.53:264][209]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 700.0
+[2025.04.09-09.12.53:683][226]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 400.0
+[2025.04.09-09.12.54:142][245]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 2100.0
+[2025.04.09-09.12.54:339][253]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 2200.0
+[2025.04.09-09.12.54:532][261]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 2300.0
+[2025.04.09-09.12.54:729][269]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 2400.0
+[2025.04.09-09.12.54:897][276]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 2500.0
+[2025.04.09-09.12.55:066][283]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 2600.0
+[2025.04.09-09.12.55:614][306]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 700.0
+[2025.04.09-09.13.08:648][829]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-09.13.08:649][829]LogWorld: BeginTearingDown for /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-09.13.08:654][829]LogWorld: UWorld::CleanupWorld for Dolby_Test, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-09.13.08:655][829]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.13.08:655][829]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test
+[2025.04.09-09.13.08:659][829]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.09-09.13.08:663][829]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.13.08:687][829]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.04.09-09.13.08:688][829]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 43
+[2025.04.09-09.13.08:688][829]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=43
+[2025.04.09-09.13.08:690][829]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=43
+[2025.04.09-09.13.08:695][829]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-09.13.08:704][829]LogUObjectHash: Compacting FUObjectHashTables data took   1.26ms
+[2025.04.09-09.13.08:756][830]LogPlayLevel: Display: Destroying online subsystem :Context_52
+[2025.04.09-09.13.45:802][699]LogEditorTransaction: Undo Move Node
+[2025.04.09-09.13.46:816][731]LogEditorTransaction: Undo Move Node
+[2025.04.09-09.14.03:021][943]LogEditorTransaction: Undo Move Nodes
+[2025.04.09-09.14.03:930][968]LogEditorTransaction: Undo Move Node
+[2025.04.09-09.14.04:946][  3]LogEditorTransaction: Undo Move Nodes
+[2025.04.09-09.15.03:475][680]LogUObjectHash: Compacting FUObjectHashTables data took   1.15ms
+[2025.04.09-09.15.25:568][229]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2736.517578
+[2025.04.09-09.15.25:804][246]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.04.09-09.15.25:805][246]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2736.740234, Update Interval: 350.608246
+[2025.04.09-09.16.09:479][304]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.94:57333, Sequence=0
+[2025.04.09-09.16.09:480][304]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.94:57333, Sequence=0
+[2025.04.09-09.16.09:480][304]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.94:57333, Sequence=0
+[2025.04.09-09.16.18:374][855]LogUObjectHash: Compacting FUObjectHashTables data took   1.10ms
+[2025.04.09-09.16.47:957][125]LogContentBundle: [Dolby_Test(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.04.09-09.16.47:957][125]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' started...
+[2025.04.09-09.16.47:963][125]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' took 6.512 ms (total: 284.639 ms)
+[2025.04.09-09.16.47:964][125]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.09-09.16.47:991][125]LogPlayLevel: Creating play world package: /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-09.16.48:000][125]LogPlayLevel: PIE: StaticDuplicateObject took: (0.009440s)
+[2025.04.09-09.16.48:000][125]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Map/Dolby_Test.Dolby_Test to /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test (0.009481s)
+[2025.04.09-09.16.48:017][125]LogUObjectHash: Compacting FUObjectHashTables data took   1.07ms
+[2025.04.09-09.16.48:022][125]LogChaosDD: Creating Chaos Debug Draw Scene for world Dolby_Test
+[2025.04.09-09.16.48:023][125]LogWorldPartition: ULevel::OnLevelLoaded(Dolby_Test)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.04.09-09.16.48:023][125]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.04.09-09.16.48:023][125]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.04.09-09.16.48:023][125]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.04.09-09.16.48:030][125]LogWorldPartition: Display: WorldPartition initialize took 6.855 ms (total: 902.839 ms)
+[2025.04.09-09.16.48:030][125]LogPlayLevel: PIE: World Init took: (0.008440s)
+[2025.04.09-09.16.48:030][125]LogAudio: Display: Creating Audio Device:                 Id: 44, Scope: Unique, Realtime: True
+[2025.04.09-09.16.48:031][125]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.09-09.16.48:031][125]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.09-09.16.48:031][125]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.09-09.16.48:031][125]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.09-09.16.48:031][125]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.09-09.16.48:031][125]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.09-09.16.48:031][125]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.09-09.16.48:031][125]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.09-09.16.48:031][125]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.09-09.16.48:031][125]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.09-09.16.48:031][125]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.09-09.16.48:033][125]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.09-09.16.48:096][125]LogAudioMixer: Display: Using Audio Hardware Device 스피커(2- Sound BlasterX G5)
+[2025.04.09-09.16.48:096][125]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.09-09.16.48:096][125]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.09-09.16.48:096][125]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.09-09.16.48:097][125]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=44
+[2025.04.09-09.16.48:097][125]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=44
+[2025.04.09-09.16.48:101][125]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=44
+[2025.04.09-09.16.48:101][125]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=44
+[2025.04.09-09.16.48:101][125]LogInit: FAudioDevice initialized with ID 44.
+[2025.04.09-09.16.48:101][125]LogAudio: Display: Audio Device (ID: 44) registered with world 'Dolby_Test'.
+[2025.04.09-09.16.48:101][125]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 44
+[2025.04.09-09.16.48:104][125]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.04.09-09.16.48:105][125]LogWorld: Bringing World /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test up for play (max tick rate 0) at 2025.04.09-18.16.48
+[2025.04.09-09.16.48:105][125]LogWorld: Bringing up level for play took: 0.001148
+[2025.04.09-09.16.48:107][125]LogOnline: OSS: Created online subsystem instance for: :Context_53
+[2025.04.09-09.16.48:114][125]LogStreaming: Display: FlushAsyncLoading(4152,4151,4150,4149,4148,4147,4146,4145,4144,4143,4142,4141,4140,4139,4138,4137,4136,4135,4134,4133,4132,4131,4130,4129,4128,4127,4126,4125,4124,4123,4122,4121,4120,4119,4118,4117,4116,4115,4113,4114,4108,4109,4110,4111,4112,4103,4104,4105,4106,4107,4101,4102,4095,4096,4097,4098,4099,4100,4091,4092,4093,4094,4077,4078,4079,4080,4081,4082,4083,4084,4085,4086,4087,4088,4089,4090): 76 QueuedPackages, 0 AsyncPackages
+[2025.04.09-09.16.48:240][125]PIE: Server logged in
+[2025.04.09-09.16.48:241][125]PIE: Play in editor total start time 0.284 seconds.
+[2025.04.09-09.16.48:762][154]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] Circle Start
+[2025.04.09-09.17.17:143][483]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-09.17.17:143][483]LogWorld: BeginTearingDown for /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-09.17.17:149][483]LogWorld: UWorld::CleanupWorld for Dolby_Test, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-09.17.17:150][483]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.17.17:150][483]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test
+[2025.04.09-09.17.17:154][483]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.09-09.17.17:159][483]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.17.17:185][483]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.04.09-09.17.17:185][483]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 44
+[2025.04.09-09.17.17:185][483]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=44
+[2025.04.09-09.17.17:187][483]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=44
+[2025.04.09-09.17.17:192][483]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-09.17.17:202][483]LogUObjectHash: Compacting FUObjectHashTables data took   1.33ms
+[2025.04.09-09.17.17:246][484]LogPlayLevel: Display: Destroying online subsystem :Context_53
+[2025.04.09-09.17.23:077][827]LogUObjectHash: Compacting FUObjectHashTables data took   1.10ms
+[2025.04.09-09.17.24:994][912]LogContentBundle: [Dolby_Test(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.04.09-09.17.24:994][912]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' started...
+[2025.04.09-09.17.25:001][912]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' took 6.402 ms (total: 291.042 ms)
+[2025.04.09-09.17.25:001][912]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.09-09.17.25:032][912]LogPlayLevel: Creating play world package: /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-09.17.25:041][912]LogPlayLevel: PIE: StaticDuplicateObject took: (0.009424s)
+[2025.04.09-09.17.25:041][912]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Map/Dolby_Test.Dolby_Test to /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test (0.009460s)
+[2025.04.09-09.17.25:060][912]LogUObjectHash: Compacting FUObjectHashTables data took   0.98ms
+[2025.04.09-09.17.25:066][912]LogChaosDD: Creating Chaos Debug Draw Scene for world Dolby_Test
+[2025.04.09-09.17.25:068][912]LogWorldPartition: ULevel::OnLevelLoaded(Dolby_Test)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.04.09-09.17.25:068][912]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.04.09-09.17.25:068][912]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.04.09-09.17.25:068][912]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.04.09-09.17.25:075][912]LogWorldPartition: Display: WorldPartition initialize took 7.252 ms (total: 910.091 ms)
+[2025.04.09-09.17.25:075][912]LogPlayLevel: PIE: World Init took: (0.008705s)
+[2025.04.09-09.17.25:076][912]LogAudio: Display: Creating Audio Device:                 Id: 45, Scope: Unique, Realtime: True
+[2025.04.09-09.17.25:076][912]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.09-09.17.25:076][912]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.09-09.17.25:076][912]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.09-09.17.25:076][912]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.09-09.17.25:076][912]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.09-09.17.25:076][912]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.09-09.17.25:076][912]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.09-09.17.25:076][912]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.09-09.17.25:076][912]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.09-09.17.25:076][912]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.09-09.17.25:076][912]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.09-09.17.25:078][912]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.09-09.17.25:144][912]LogAudioMixer: Display: Using Audio Hardware Device 스피커(2- Sound BlasterX G5)
+[2025.04.09-09.17.25:144][912]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.09-09.17.25:144][912]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.09-09.17.25:144][912]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.09-09.17.25:144][912]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=45
+[2025.04.09-09.17.25:144][912]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=45
+[2025.04.09-09.17.25:147][912]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=45
+[2025.04.09-09.17.25:147][912]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=45
+[2025.04.09-09.17.25:147][912]LogInit: FAudioDevice initialized with ID 45.
+[2025.04.09-09.17.25:147][912]LogAudio: Display: Audio Device (ID: 45) registered with world 'Dolby_Test'.
+[2025.04.09-09.17.25:147][912]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 45
+[2025.04.09-09.17.25:150][912]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.04.09-09.17.25:152][912]LogWorld: Bringing World /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test up for play (max tick rate 0) at 2025.04.09-18.17.25
+[2025.04.09-09.17.25:152][912]LogWorld: Bringing up level for play took: 0.001396
+[2025.04.09-09.17.25:155][912]LogOnline: OSS: Created online subsystem instance for: :Context_54
+[2025.04.09-09.17.25:164][912]LogStreaming: Display: FlushAsyncLoading(4231,4230,4229,4228,4227,4226,4225,4224,4223,4222,4221,4220,4219,4218,4217,4216,4215,4214,4213,4212,4211,4210,4209,4208,4207,4206,4205,4204,4203,4202,4201,4200,4199,4197,4198,4196,4191,4192,4193,4194,4195,4186,4187,4188,4189,4190,4184,4185,4180,4181,4182,4183,4174,4175,4176,4177,4178,4179,4173,4172,4171,4170,4156,4157,4158,4159,4160,4161,4162,4163,4164,4165,4166,4167,4168,4169): 76 QueuedPackages, 0 AsyncPackages
+[2025.04.09-09.17.25:295][912]PIE: Server logged in
+[2025.04.09-09.17.25:296][912]PIE: Play in editor total start time 0.302 seconds.
+[2025.04.09-09.17.26:064][949]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] Circle Start
+[2025.04.09-09.17.37:007][101]LogStreaming: Display: UWorld::AddToWorld: updating components for /Memory/UEDPIE_0_7GFC9ZJ317F94A6RN8SUZHGQ1 took (less than) 26.33 ms
+[2025.04.09-09.17.37:534][129]LogStreaming: Display: UWorld::AddToWorld: updating components for /Memory/UEDPIE_0_3QIKS8ZKNO6Y1ILNHWZOR2VZ9 took (less than) 26.36 ms
+[2025.04.09-09.17.41:236][319]LogStreaming: Display: UWorld::AddToWorld: updating components for /Memory/UEDPIE_0_AD8QQYZHU8JDBOPTHJPB5J45T took (less than) 31.60 ms
+[2025.04.09-09.17.47:243][618]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-09.17.47:243][618]LogWorld: BeginTearingDown for /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-09.17.47:249][618]LogWorld: UWorld::CleanupWorld for Dolby_Test, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-09.17.47:249][618]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.17.47:249][618]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test
+[2025.04.09-09.17.47:254][618]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.09-09.17.47:257][618]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.17.47:283][618]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.04.09-09.17.47:283][618]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 45
+[2025.04.09-09.17.47:283][618]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=45
+[2025.04.09-09.17.47:285][618]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=45
+[2025.04.09-09.17.47:291][618]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-09.17.47:299][618]LogUObjectHash: Compacting FUObjectHashTables data took   1.46ms
+[2025.04.09-09.17.47:339][619]LogPlayLevel: Display: Destroying online subsystem :Context_54
+[2025.04.09-09.19.16:167][853]LogEditorTransaction: Undo Create Pin Link
+[2025.04.09-09.20.04:836][937]LogUObjectHash: Compacting FUObjectHashTables data took   1.07ms
+[2025.04.09-09.20.05:947][970]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.09-09.20.06:006][970]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter] ([2] browsable assets)...
+[2025.04.09-09.20.06:040][970]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter]
+[2025.04.09-09.20.06:040][970]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter]
+[2025.04.09-09.20.06:098][970]LogSavePackage: Moving output files for package: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter
+[2025.04.09-09.20.06:098][970]LogSavePackage: Moving '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Saved/BP_ThirdPersonCharacterFF753A284919F51083567AA0D4935454.tmp' to '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset'
+[2025.04.09-09.20.06:107][970]LogFileHelpers: InternalPromptForCheckoutAndSave took 160.226 ms (total: 4.02 sec)
+[2025.04.09-09.20.06:155][970]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.09-09.20.06:156][970]LogContentValidation: Enabled validators:
+[2025.04.09-09.20.06:156][970]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.09-09.20.06:156][970]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.09-09.20.06:156][970]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.09-09.20.06:156][970]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.09-09.20.06:156][970]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.09-09.20.06:156][970]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.09-09.20.06:156][970]AssetCheck: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter Validating asset
+[2025.04.09-09.20.11:685][275]LogContentBundle: [Dolby_Test(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.04.09-09.20.11:685][275]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' started...
+[2025.04.09-09.20.11:692][275]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' took 6.333 ms (total: 297.376 ms)
+[2025.04.09-09.20.11:692][275]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.09-09.20.11:715][275]LogPlayLevel: Creating play world package: /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-09.20.11:724][275]LogPlayLevel: PIE: StaticDuplicateObject took: (0.009526s)
+[2025.04.09-09.20.11:725][275]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Map/Dolby_Test.Dolby_Test to /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test (0.009565s)
+[2025.04.09-09.20.11:740][275]LogUObjectHash: Compacting FUObjectHashTables data took   0.97ms
+[2025.04.09-09.20.11:747][275]LogChaosDD: Creating Chaos Debug Draw Scene for world Dolby_Test
+[2025.04.09-09.20.11:749][275]LogWorldPartition: ULevel::OnLevelLoaded(Dolby_Test)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.04.09-09.20.11:749][275]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.04.09-09.20.11:749][275]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.04.09-09.20.11:749][275]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.04.09-09.20.11:755][275]LogWorldPartition: Display: WorldPartition initialize took 6.786 ms (total: 916.877 ms)
+[2025.04.09-09.20.11:755][275]LogPlayLevel: PIE: World Init took: (0.008094s)
+[2025.04.09-09.20.11:756][275]LogAudio: Display: Creating Audio Device:                 Id: 46, Scope: Unique, Realtime: True
+[2025.04.09-09.20.11:756][275]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.09-09.20.11:756][275]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.09-09.20.11:756][275]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.09-09.20.11:756][275]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.09-09.20.11:756][275]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.09-09.20.11:756][275]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.09-09.20.11:756][275]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.09-09.20.11:756][275]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.09-09.20.11:756][275]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.09-09.20.11:756][275]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.09-09.20.11:756][275]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.09-09.20.11:758][275]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.09-09.20.11:824][275]LogAudioMixer: Display: Using Audio Hardware Device 스피커(2- Sound BlasterX G5)
+[2025.04.09-09.20.11:824][275]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.09-09.20.11:824][275]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.09-09.20.11:824][275]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.09-09.20.11:825][275]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=46
+[2025.04.09-09.20.11:825][275]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=46
+[2025.04.09-09.20.11:827][275]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=46
+[2025.04.09-09.20.11:827][275]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=46
+[2025.04.09-09.20.11:827][275]LogInit: FAudioDevice initialized with ID 46.
+[2025.04.09-09.20.11:827][275]LogAudio: Display: Audio Device (ID: 46) registered with world 'Dolby_Test'.
+[2025.04.09-09.20.11:827][275]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 46
+[2025.04.09-09.20.11:829][275]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.04.09-09.20.11:831][275]LogWorld: Bringing World /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test up for play (max tick rate 0) at 2025.04.09-18.20.11
+[2025.04.09-09.20.11:831][275]LogWorld: Bringing up level for play took: 0.001323
+[2025.04.09-09.20.11:833][275]LogOnline: OSS: Created online subsystem instance for: :Context_55
+[2025.04.09-09.20.11:840][275]LogStreaming: Display: FlushAsyncLoading(4312,4311,4310,4309,4308,4307,4306,4305,4304,4303,4302,4301,4300,4299,4298,4297,4296,4295,4294,4293,4292,4291,4290,4289,4288,4287,4286,4285,4284,4283,4282,4281,4280,4279,4278,4277,4276,4275,4273,4274,4268,4269,4270,4271,4272,4263,4264,4265,4266,4267,4261,4262,4255,4256,4257,4258,4259,4260,4251,4252,4253,4254,4250,4249,4235,4236,4237,4238,4239,4240,4241,4242,4243,4244,4245,4246,4247,4248): 78 QueuedPackages, 0 AsyncPackages
+[2025.04.09-09.20.11:974][275]PIE: Server logged in
+[2025.04.09-09.20.11:975][275]PIE: Play in editor total start time 0.29 seconds.
+[2025.04.09-09.20.13:151][336]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] Circle Start
+[2025.04.09-09.20.22:805][852]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-09.20.22:805][852]LogWorld: BeginTearingDown for /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-09.20.22:813][852]LogWorld: UWorld::CleanupWorld for Dolby_Test, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-09.20.22:814][852]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.20.22:814][852]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test
+[2025.04.09-09.20.22:819][852]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.09-09.20.22:823][852]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.20.22:852][852]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.04.09-09.20.22:853][852]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 46
+[2025.04.09-09.20.22:853][852]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=46
+[2025.04.09-09.20.22:855][852]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=46
+[2025.04.09-09.20.22:862][852]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-09.20.22:870][852]LogUObjectHash: Compacting FUObjectHashTables data took   1.18ms
+[2025.04.09-09.20.22:916][853]LogPlayLevel: Display: Destroying online subsystem :Context_55
+[2025.04.09-09.20.51:582][462]LogUObjectHash: Compacting FUObjectHashTables data took   1.12ms
+[2025.04.09-09.20.52:370][487]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.09-09.20.52:422][487]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter] ([2] browsable assets)...
+[2025.04.09-09.20.52:455][487]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter]
+[2025.04.09-09.20.52:455][487]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter]
+[2025.04.09-09.20.52:510][487]LogSavePackage: Moving output files for package: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter
+[2025.04.09-09.20.52:511][487]LogSavePackage: Moving '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Saved/BP_ThirdPersonCharacter1FB33E3041BD4A1185361C9A178C3EAA.tmp' to '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset'
+[2025.04.09-09.20.52:518][487]LogFileHelpers: InternalPromptForCheckoutAndSave took 148.431 ms (total: 4.17 sec)
+[2025.04.09-09.20.52:571][487]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.09-09.20.52:571][487]LogContentValidation: Enabled validators:
+[2025.04.09-09.20.52:571][487]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.09-09.20.52:571][487]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.09-09.20.52:571][487]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.09-09.20.52:571][487]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.09-09.20.52:571][487]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.09-09.20.52:571][487]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.09-09.20.52:571][487]AssetCheck: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter Validating asset
+[2025.04.09-09.20.54:151][577]LogContentBundle: [Dolby_Test(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.04.09-09.20.54:151][577]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' started...
+[2025.04.09-09.20.54:158][577]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' took 6.997 ms (total: 304.373 ms)
+[2025.04.09-09.20.54:158][577]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.09-09.20.54:186][577]LogPlayLevel: Creating play world package: /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-09.20.54:196][577]LogPlayLevel: PIE: StaticDuplicateObject took: (0.009694s)
+[2025.04.09-09.20.54:196][577]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Map/Dolby_Test.Dolby_Test to /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test (0.009735s)
+[2025.04.09-09.20.54:219][577]LogUObjectHash: Compacting FUObjectHashTables data took   1.00ms
+[2025.04.09-09.20.54:225][577]LogChaosDD: Creating Chaos Debug Draw Scene for world Dolby_Test
+[2025.04.09-09.20.54:227][577]LogWorldPartition: ULevel::OnLevelLoaded(Dolby_Test)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.04.09-09.20.54:227][577]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.04.09-09.20.54:227][577]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.04.09-09.20.54:227][577]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.04.09-09.20.54:235][577]LogWorldPartition: Display: WorldPartition initialize took 8.305 ms (total: 925.183 ms)
+[2025.04.09-09.20.54:235][577]LogPlayLevel: PIE: World Init took: (0.009875s)
+[2025.04.09-09.20.54:236][577]LogAudio: Display: Creating Audio Device:                 Id: 47, Scope: Unique, Realtime: True
+[2025.04.09-09.20.54:236][577]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.09-09.20.54:236][577]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.09-09.20.54:236][577]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.09-09.20.54:236][577]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.09-09.20.54:236][577]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.09-09.20.54:236][577]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.09-09.20.54:236][577]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.09-09.20.54:236][577]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.09-09.20.54:236][577]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.09-09.20.54:236][577]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.09-09.20.54:236][577]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.09-09.20.54:239][577]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.09-09.20.54:307][577]LogAudioMixer: Display: Using Audio Hardware Device 스피커(2- Sound BlasterX G5)
+[2025.04.09-09.20.54:307][577]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.09-09.20.54:307][577]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.09-09.20.54:307][577]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.09-09.20.54:308][577]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=47
+[2025.04.09-09.20.54:308][577]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=47
+[2025.04.09-09.20.54:310][577]LogInit: FAudioDevice initialized with ID 47.
+[2025.04.09-09.20.54:310][577]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=47
+[2025.04.09-09.20.54:311][577]LogAudio: Display: Audio Device (ID: 47) registered with world 'Dolby_Test'.
+[2025.04.09-09.20.54:311][577]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=47
+[2025.04.09-09.20.54:311][577]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 47
+[2025.04.09-09.20.54:314][577]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.04.09-09.20.54:316][577]LogWorld: Bringing World /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test up for play (max tick rate 0) at 2025.04.09-18.20.54
+[2025.04.09-09.20.54:316][577]LogWorld: Bringing up level for play took: 0.001648
+[2025.04.09-09.20.54:319][577]LogOnline: OSS: Created online subsystem instance for: :Context_56
+[2025.04.09-09.20.54:326][577]LogStreaming: Display: FlushAsyncLoading(4389,4388,4387,4386,4385,4384,4383,4382,4381,4380,4379,4378,4377,4376,4375,4374,4373,4372,4371,4370,4369,4368,4367,4366,4365,4364,4363,4362,4361,4360,4359,4358,4357,4356,4355,4354,4353,4352,4351,4345,4346,4347,4348,4349,4350,4340,4341,4342,4343,4344,4338,4339,4333,4334,4335,4336,4337,4331,4332,4327,4328,4329,4330,4313,4314,4315,4316,4317,4318,4319,4320,4321,4322,4323,4324,4325,4326): 77 QueuedPackages, 0 AsyncPackages
+[2025.04.09-09.20.54:455][577]PIE: Server logged in
+[2025.04.09-09.20.54:456][577]PIE: Play in editor total start time 0.306 seconds.
+[2025.04.09-09.20.54:945][607]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] Circle Start
+[2025.04.09-09.21.20:196][937]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-09.21.20:196][937]LogWorld: BeginTearingDown for /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-09.21.20:203][937]LogWorld: UWorld::CleanupWorld for Dolby_Test, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-09.21.20:203][937]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.21.20:204][937]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test
+[2025.04.09-09.21.20:208][937]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.09-09.21.20:214][937]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.21.20:242][937]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.04.09-09.21.20:242][937]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 47
+[2025.04.09-09.21.20:242][937]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=47
+[2025.04.09-09.21.20:244][937]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=47
+[2025.04.09-09.21.20:250][937]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-09.21.20:260][937]LogUObjectHash: Compacting FUObjectHashTables data took   1.47ms
+[2025.04.09-09.21.20:307][938]LogPlayLevel: Display: Destroying online subsystem :Context_56
+[2025.04.09-09.21.26:298][320]LogUObjectHash: Compacting FUObjectHashTables data took   1.01ms
+[2025.04.09-09.21.28:097][399]LogContentBundle: [Dolby_Test(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.04.09-09.21.28:097][399]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' started...
+[2025.04.09-09.21.28:103][399]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' took 6.175 ms (total: 310.549 ms)
+[2025.04.09-09.21.28:103][399]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.09-09.21.28:103][399]LogPlayLevel: Creating play world package: /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-09.21.28:113][399]LogPlayLevel: PIE: StaticDuplicateObject took: (0.009380s)
+[2025.04.09-09.21.28:113][399]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Map/Dolby_Test.Dolby_Test to /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test (0.009408s)
+[2025.04.09-09.21.28:130][399]LogUObjectHash: Compacting FUObjectHashTables data took   0.93ms
+[2025.04.09-09.21.28:137][399]LogChaosDD: Creating Chaos Debug Draw Scene for world Dolby_Test
+[2025.04.09-09.21.28:139][399]LogWorldPartition: ULevel::OnLevelLoaded(Dolby_Test)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.04.09-09.21.28:139][399]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.04.09-09.21.28:139][399]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.04.09-09.21.28:139][399]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.04.09-09.21.28:145][399]LogWorldPartition: Display: WorldPartition initialize took 6.719 ms (total: 931.902 ms)
+[2025.04.09-09.21.28:146][399]LogPlayLevel: PIE: World Init took: (0.008120s)
+[2025.04.09-09.21.28:146][399]LogAudio: Display: Creating Audio Device:                 Id: 48, Scope: Unique, Realtime: True
+[2025.04.09-09.21.28:146][399]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.09-09.21.28:146][399]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.09-09.21.28:146][399]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.09-09.21.28:146][399]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.09-09.21.28:146][399]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.09-09.21.28:146][399]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.09-09.21.28:146][399]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.09-09.21.28:146][399]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.09-09.21.28:146][399]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.09-09.21.28:146][399]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.09-09.21.28:146][399]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.09-09.21.28:150][399]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.09-09.21.28:208][399]LogAudioMixer: Display: Using Audio Hardware Device 스피커(2- Sound BlasterX G5)
+[2025.04.09-09.21.28:209][399]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.09-09.21.28:209][399]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.09-09.21.28:209][399]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.09-09.21.28:209][399]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=48
+[2025.04.09-09.21.28:209][399]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=48
+[2025.04.09-09.21.28:212][399]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=48
+[2025.04.09-09.21.28:212][399]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=48
+[2025.04.09-09.21.28:212][399]LogInit: FAudioDevice initialized with ID 48.
+[2025.04.09-09.21.28:212][399]LogAudio: Display: Audio Device (ID: 48) registered with world 'Dolby_Test'.
+[2025.04.09-09.21.28:212][399]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 48
+[2025.04.09-09.21.28:215][399]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.04.09-09.21.28:216][399]LogWorld: Bringing World /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test up for play (max tick rate 0) at 2025.04.09-18.21.28
+[2025.04.09-09.21.28:216][399]LogWorld: Bringing up level for play took: 0.001342
+[2025.04.09-09.21.28:219][399]LogOnline: OSS: Created online subsystem instance for: :Context_57
+[2025.04.09-09.21.28:225][399]LogStreaming: Display: FlushAsyncLoading(4465,4464,4463,4462,4461,4460,4459,4458,4457,4456,4455,4454,4453,4452,4451,4450,4449,4448,4447,4446,4445,4444,4443,4442,4441,4440,4439,4438,4437,4436,4435,4434,4433,4432,4431,4430,4429,4428,4426,4427,4421,4422,4423,4424,4425,4416,4417,4418,4419,4420,4414,4415,4408,4409,4410,4411,4412,4413,4404,4405,4406,4407,4390,4391,4392,4393,4394,4395,4396,4397,4398,4399,4400,4401,4402,4403): 76 QueuedPackages, 0 AsyncPackages
+[2025.04.09-09.21.28:348][399]PIE: Server logged in
+[2025.04.09-09.21.28:349][399]PIE: Play in editor total start time 0.253 seconds.
+[2025.04.09-09.21.28:812][420]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] Circle Start
+[2025.04.09-09.21.36:133][833]LogStreaming: Display: UWorld::AddToWorld: updating components for /Memory/UEDPIE_0_7GFC9ZJ317F94A6RN8SUZHGQ1 took (less than) 23.52 ms
+[2025.04.09-09.21.55:307][927]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-09.21.55:307][927]LogWorld: BeginTearingDown for /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-09.21.55:313][927]LogWorld: UWorld::CleanupWorld for Dolby_Test, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-09.21.55:314][927]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.21.55:314][927]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test
+[2025.04.09-09.21.55:319][927]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.09-09.21.55:323][927]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.21.55:355][927]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.04.09-09.21.55:356][927]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 48
+[2025.04.09-09.21.55:356][927]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=48
+[2025.04.09-09.21.55:358][927]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=48
+[2025.04.09-09.21.55:363][927]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-09.21.55:373][927]LogUObjectHash: Compacting FUObjectHashTables data took   1.20ms
+[2025.04.09-09.21.55:417][928]LogPlayLevel: Display: Destroying online subsystem :Context_57
+[2025.04.09-09.21.58:009][ 78]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 3128.965088
+[2025.04.09-09.21.58:242][ 95]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.04.09-09.21.58:242][ 95]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 3129.184326, Update Interval: 311.874756
+[2025.04.09-09.22.00:868][271]LogUObjectHash: Compacting FUObjectHashTables data took   1.18ms
+[2025.04.09-09.22.02:310][333]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.09-09.22.02:372][333]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter] ([2] browsable assets)...
+[2025.04.09-09.22.02:407][333]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter]
+[2025.04.09-09.22.02:407][333]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter]
+[2025.04.09-09.22.02:465][333]LogSavePackage: Moving output files for package: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter
+[2025.04.09-09.22.02:465][333]LogSavePackage: Moving '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Saved/BP_ThirdPersonCharacterF5A6D95B49F8B5754EEC0EB078AD4A2C.tmp' to '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset'
+[2025.04.09-09.22.02:473][333]LogFileHelpers: InternalPromptForCheckoutAndSave took 162.553 ms (total: 4.33 sec)
+[2025.04.09-09.22.02:521][333]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.09-09.22.02:521][333]LogContentValidation: Enabled validators:
+[2025.04.09-09.22.02:521][333]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.09-09.22.02:521][333]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.09-09.22.02:521][333]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.09-09.22.02:521][333]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.09-09.22.02:521][333]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.09-09.22.02:521][333]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.09-09.22.02:521][333]AssetCheck: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter Validating asset
+[2025.04.09-09.22.03:911][419]LogContentBundle: [Dolby_Test(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.04.09-09.22.03:911][419]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' started...
+[2025.04.09-09.22.03:918][419]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' took 7.170 ms (total: 317.719 ms)
+[2025.04.09-09.22.03:918][419]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.09-09.22.03:918][419]LogPlayLevel: Creating play world package: /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-09.22.03:928][419]LogPlayLevel: PIE: StaticDuplicateObject took: (0.009581s)
+[2025.04.09-09.22.03:928][419]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Map/Dolby_Test.Dolby_Test to /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test (0.009614s)
+[2025.04.09-09.22.03:947][419]LogUObjectHash: Compacting FUObjectHashTables data took   1.00ms
+[2025.04.09-09.22.03:954][419]LogChaosDD: Creating Chaos Debug Draw Scene for world Dolby_Test
+[2025.04.09-09.22.03:955][419]LogWorldPartition: ULevel::OnLevelLoaded(Dolby_Test)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.04.09-09.22.03:955][419]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.04.09-09.22.03:955][419]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.04.09-09.22.03:955][419]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.04.09-09.22.03:962][419]LogWorldPartition: Display: WorldPartition initialize took 7.344 ms (total: 939.247 ms)
+[2025.04.09-09.22.03:962][419]LogPlayLevel: PIE: World Init took: (0.008799s)
+[2025.04.09-09.22.03:963][419]LogAudio: Display: Creating Audio Device:                 Id: 49, Scope: Unique, Realtime: True
+[2025.04.09-09.22.03:963][419]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.09-09.22.03:963][419]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.09-09.22.03:963][419]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.09-09.22.03:963][419]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.09-09.22.03:963][419]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.09-09.22.03:963][419]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.09-09.22.03:963][419]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.09-09.22.03:963][419]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.09-09.22.03:963][419]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.09-09.22.03:963][419]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.09-09.22.03:963][419]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.09-09.22.03:965][419]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.09-09.22.04:031][419]LogAudioMixer: Display: Using Audio Hardware Device 스피커(2- Sound BlasterX G5)
+[2025.04.09-09.22.04:032][419]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.09-09.22.04:032][419]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.09-09.22.04:032][419]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.09-09.22.04:032][419]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=49
+[2025.04.09-09.22.04:032][419]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=49
+[2025.04.09-09.22.04:035][419]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=49
+[2025.04.09-09.22.04:035][419]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=49
+[2025.04.09-09.22.04:035][419]LogInit: FAudioDevice initialized with ID 49.
+[2025.04.09-09.22.04:035][419]LogAudio: Display: Audio Device (ID: 49) registered with world 'Dolby_Test'.
+[2025.04.09-09.22.04:035][419]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 49
+[2025.04.09-09.22.04:037][419]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.04.09-09.22.04:038][419]LogWorld: Bringing World /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test up for play (max tick rate 0) at 2025.04.09-18.22.04
+[2025.04.09-09.22.04:039][419]LogWorld: Bringing up level for play took: 0.001111
+[2025.04.09-09.22.04:041][419]LogOnline: OSS: Created online subsystem instance for: :Context_58
+[2025.04.09-09.22.04:048][419]LogStreaming: Display: FlushAsyncLoading(4545,4544,4543,4542,4541,4540,4539,4538,4537,4536,4535,4534,4533,4532,4531,4530,4529,4528,4527,4526,4525,4524,4523,4522,4521,4520,4519,4518,4517,4516,4515,4514,4513,4512,4511,4510,4509,4508,4507,4506,4501,4502,4503,4504,4505,4495,4496,4497,4498,4499,4500,4490,4491,4492,4493,4494,4488,4489,4486,4487,4482,4483,4484,4485,4468,4469,4470,4471,4472,4473,4474,4475,4476,4477,4478,4479,4480,4481): 78 QueuedPackages, 0 AsyncPackages
+[2025.04.09-09.22.04:183][419]PIE: Server logged in
+[2025.04.09-09.22.04:184][419]PIE: Play in editor total start time 0.273 seconds.
+[2025.04.09-09.22.04:646][435]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] Circle Start
+[2025.04.09-09.22.10:117][731]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-09.22.10:117][731]LogWorld: BeginTearingDown for /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-09.22.10:125][731]LogWorld: UWorld::CleanupWorld for Dolby_Test, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-09.22.10:125][731]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.22.10:125][731]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test
+[2025.04.09-09.22.10:130][731]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.09-09.22.10:135][731]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.22.10:160][731]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.04.09-09.22.10:160][731]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 49
+[2025.04.09-09.22.10:161][731]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=49
+[2025.04.09-09.22.10:163][731]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=49
+[2025.04.09-09.22.10:170][731]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-09.22.10:178][731]LogUObjectHash: Compacting FUObjectHashTables data took   1.41ms
+[2025.04.09-09.22.10:221][732]LogPlayLevel: Display: Destroying online subsystem :Context_58
+[2025.04.09-09.22.11:548][813]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.09-09.22.11:605][813]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter] ([2] browsable assets)...
+[2025.04.09-09.22.11:605][813]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter]
+[2025.04.09-09.22.11:660][813]LogSavePackage: Moving output files for package: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter
+[2025.04.09-09.22.11:660][813]LogSavePackage: Moving '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Saved/BP_ThirdPersonCharacter9B9888814179734C84F13FA4FBAFB498.tmp' to '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset'
+[2025.04.09-09.22.11:668][813]LogFileHelpers: InternalPromptForCheckoutAndSave took 119.617 ms (total: 4.45 sec)
+[2025.04.09-09.22.11:721][813]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.09-09.22.11:721][813]LogContentValidation: Enabled validators:
+[2025.04.09-09.22.11:721][813]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.09-09.22.11:721][813]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.09-09.22.11:721][813]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.09-09.22.11:721][813]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.09-09.22.11:721][813]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.09-09.22.11:721][813]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.09-09.22.11:721][813]AssetCheck: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter Validating asset
+[2025.04.09-09.22.49:931][778]LogUObjectHash: Compacting FUObjectHashTables data took   1.14ms
+[2025.04.09-09.22.50:963][812]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.09-09.22.51:020][812]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter] ([2] browsable assets)...
+[2025.04.09-09.22.51:054][812]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter]
+[2025.04.09-09.22.51:054][812]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter]
+[2025.04.09-09.22.51:108][812]LogSavePackage: Moving output files for package: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter
+[2025.04.09-09.22.51:108][812]LogSavePackage: Moving '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Saved/BP_ThirdPersonCharacterE2F73428433AFF99BD180ABF5FEF7F5E.tmp' to '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset'
+[2025.04.09-09.22.51:115][812]LogFileHelpers: InternalPromptForCheckoutAndSave took 152.283 ms (total: 4.61 sec)
+[2025.04.09-09.22.51:169][812]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.09-09.22.51:169][812]LogContentValidation: Enabled validators:
+[2025.04.09-09.22.51:169][812]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.09-09.22.51:169][812]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.09-09.22.51:169][812]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.09-09.22.51:169][812]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.09-09.22.51:169][812]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.09-09.22.51:169][812]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.09-09.22.51:169][812]AssetCheck: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter Validating asset
+[2025.04.09-09.22.59:035][189]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.09-09.22.59:087][189]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter] ([2] browsable assets)...
+[2025.04.09-09.22.59:087][189]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter]
+[2025.04.09-09.22.59:142][189]LogSavePackage: Moving output files for package: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter
+[2025.04.09-09.22.59:142][189]LogSavePackage: Moving '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Saved/BP_ThirdPersonCharacter275DBB844770B8887408CA8062BDB098.tmp' to '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset'
+[2025.04.09-09.22.59:150][189]LogFileHelpers: InternalPromptForCheckoutAndSave took 114.391 ms (total: 4.72 sec)
+[2025.04.09-09.22.59:188][189]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.09-09.22.59:188][189]LogContentValidation: Enabled validators:
+[2025.04.09-09.22.59:188][189]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.09-09.22.59:188][189]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.09-09.22.59:188][189]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.09-09.22.59:188][189]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.09-09.22.59:188][189]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.09-09.22.59:188][189]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.09-09.22.59:188][189]AssetCheck: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter Validating asset
+[2025.04.09-09.23.00:865][264]LogContentBundle: [Dolby_Test(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.04.09-09.23.00:865][264]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' started...
+[2025.04.09-09.23.00:871][264]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' took 6.322 ms (total: 324.042 ms)
+[2025.04.09-09.23.00:871][264]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.09-09.23.00:872][264]LogPlayLevel: Creating play world package: /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-09.23.00:881][264]LogPlayLevel: PIE: StaticDuplicateObject took: (0.009227s)
+[2025.04.09-09.23.00:881][264]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Map/Dolby_Test.Dolby_Test to /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test (0.009260s)
+[2025.04.09-09.23.00:903][264]LogUObjectHash: Compacting FUObjectHashTables data took   0.95ms
+[2025.04.09-09.23.00:909][264]LogChaosDD: Creating Chaos Debug Draw Scene for world Dolby_Test
+[2025.04.09-09.23.00:910][264]LogWorldPartition: ULevel::OnLevelLoaded(Dolby_Test)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.04.09-09.23.00:910][264]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.04.09-09.23.00:910][264]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.04.09-09.23.00:910][264]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.04.09-09.23.00:917][264]LogWorldPartition: Display: WorldPartition initialize took 7.240 ms (total: 946.488 ms)
+[2025.04.09-09.23.00:917][264]LogPlayLevel: PIE: World Init took: (0.008597s)
+[2025.04.09-09.23.00:918][264]LogAudio: Display: Creating Audio Device:                 Id: 50, Scope: Unique, Realtime: True
+[2025.04.09-09.23.00:918][264]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.09-09.23.00:918][264]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.09-09.23.00:918][264]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.09-09.23.00:918][264]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.09-09.23.00:918][264]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.09-09.23.00:918][264]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.09-09.23.00:918][264]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.09-09.23.00:918][264]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.09-09.23.00:918][264]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.09-09.23.00:918][264]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.09-09.23.00:918][264]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.09-09.23.00:920][264]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.09-09.23.00:985][264]LogAudioMixer: Display: Using Audio Hardware Device 스피커(2- Sound BlasterX G5)
+[2025.04.09-09.23.00:985][264]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.09-09.23.00:985][264]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.09-09.23.00:985][264]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.09-09.23.00:985][264]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=50
+[2025.04.09-09.23.00:985][264]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=50
+[2025.04.09-09.23.00:988][264]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=50
+[2025.04.09-09.23.00:988][264]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=50
+[2025.04.09-09.23.00:988][264]LogInit: FAudioDevice initialized with ID 50.
+[2025.04.09-09.23.00:988][264]LogAudio: Display: Audio Device (ID: 50) registered with world 'Dolby_Test'.
+[2025.04.09-09.23.00:988][264]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 50
+[2025.04.09-09.23.00:991][264]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.04.09-09.23.00:992][264]LogWorld: Bringing World /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test up for play (max tick rate 0) at 2025.04.09-18.23.00
+[2025.04.09-09.23.00:992][264]LogWorld: Bringing up level for play took: 0.001266
+[2025.04.09-09.23.00:995][264]LogOnline: OSS: Created online subsystem instance for: :Context_59
+[2025.04.09-09.23.01:002][264]LogStreaming: Display: FlushAsyncLoading(4623,4622,4621,4620,4619,4618,4617,4616,4615,4614,4613,4612,4611,4610,4609,4608,4607,4606,4605,4604,4603,4602,4601,4600,4599,4598,4597,4596,4595,4594,4593,4592,4591,4590,4589,4588,4587,4586,4585,4579,4580,4581,4582,4583,4584,4574,4575,4576,4577,4578,4573,4571,4572,4566,4567,4568,4569,4570,4564,4565,4560,4561,4562,4563,4546,4547,4548,4549,4550,4551,4552,4553,4554,4555,4556,4557,4558,4559): 78 QueuedPackages, 0 AsyncPackages
+[2025.04.09-09.23.01:134][264]PIE: Server logged in
+[2025.04.09-09.23.01:135][264]PIE: Play in editor total start time 0.27 seconds.
+[2025.04.09-09.23.03:005][354]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] Circle Start
+[2025.04.09-09.23.17:599][655]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 10.0
+[2025.04.09-09.23.18:993][716]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 20.0
+[2025.04.09-09.23.19:485][734]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 30.0
+[2025.04.09-09.23.19:928][750]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 40.0
+[2025.04.09-09.23.20:498][773]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 50.0
+[2025.04.09-09.23.20:959][795]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 60.0
+[2025.04.09-09.23.45:353][ 64]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 70.0
+[2025.04.09-09.23.46:358][107]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 80.0
+[2025.04.09-09.23.46:786][127]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 90.0
+[2025.04.09-09.23.47:871][178]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 100.0
+[2025.04.09-09.23.49:209][240]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 110.0
+[2025.04.09-09.24.01:376][526]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 100.0
+[2025.04.09-09.24.02:324][571]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 110.0
+[2025.04.09-09.24.02:554][582]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 120.0
+[2025.04.09-09.24.03:369][621]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 130.0
+[2025.04.09-09.24.04:018][652]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 140.0
+[2025.04.09-09.24.04:930][694]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 150.0
+[2025.04.09-09.24.05:504][720]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 160.0
+[2025.04.09-09.24.06:468][765]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 170.0
+[2025.04.09-09.24.07:076][794]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 180.0
+[2025.04.09-09.24.07:848][830]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 190.0
+[2025.04.09-09.24.09:196][892]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 180.0
+[2025.04.09-09.24.09:655][912]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 190.0
+[2025.04.09-09.24.10:040][929]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 200.0
+[2025.04.09-09.24.11:083][976]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 210.0
+[2025.04.09-09.24.14:461][129]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1100.0
+[2025.04.09-09.24.14:768][143]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1200.0
+[2025.04.09-09.24.15:069][157]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1300.0
+[2025.04.09-09.24.15:965][198]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1300.0
+[2025.04.09-09.24.16:580][227]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1600.0
+[2025.04.09-09.24.17:122][252]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1900.0
+[2025.04.09-09.24.17:539][271]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 2200.0
+[2025.04.09-09.24.18:573][316]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 2500.0
+[2025.04.09-09.24.18:871][329]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 2800.0
+[2025.04.09-09.24.19:096][339]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 3100.0
+[2025.04.09-09.24.20:729][416]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 2800.0
+[2025.04.09-09.24.22:752][510]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1400.0
+[2025.04.09-09.24.22:933][518]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1500.0
+[2025.04.09-09.24.23:135][527]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1600.0
+[2025.04.09-09.24.23:338][536]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1700.0
+[2025.04.09-09.24.23:522][544]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1800.0
+[2025.04.09-09.24.23:676][551]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1900.0
+[2025.04.09-09.24.23:845][559]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 2000.0
+[2025.04.09-09.24.24:037][568]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 2100.0
+[2025.04.09-09.24.24:206][576]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 2200.0
+[2025.04.09-09.24.24:401][585]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 2300.0
+[2025.04.09-09.24.24:602][594]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 2400.0
+[2025.04.09-09.24.24:785][602]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 2500.0
+[2025.04.09-09.24.24:996][612]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 2600.0
+[2025.04.09-09.24.25:143][619]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 2700.0
+[2025.04.09-09.24.26:878][700]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] Right
+[2025.04.09-09.24.29:630][825]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] Left
+[2025.04.09-09.24.32:651][959]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 2500.0
+[2025.04.09-09.24.32:841][968]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 2200.0
+[2025.04.09-09.24.33:033][977]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1900.0
+[2025.04.09-09.24.33:225][986]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1600.0
+[2025.04.09-09.24.33:397][994]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1300.0
+[2025.04.09-09.24.33:592][  3]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 1000.0
+[2025.04.09-09.24.33:746][ 10]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 700.0
+[2025.04.09-09.24.34:178][ 30]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 400.0
+[2025.04.09-09.24.35:094][ 72]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.4.36:54684, Sequence=0
+[2025.04.09-09.24.35:094][ 72]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.4.36:54684, Sequence=0
+[2025.04.09-09.24.35:862][108]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 2800.0
+[2025.04.09-09.24.36:070][117]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 2900.0
+[2025.04.09-09.24.36:227][124]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 3000.0
+[2025.04.09-09.24.36:428][133]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 3100.0
+[2025.04.09-09.24.36:588][140]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 3200.0
+[2025.04.09-09.24.36:747][147]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 3300.0
+[2025.04.09-09.24.36:946][156]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 3400.0
+[2025.04.09-09.24.37:146][165]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 3500.0
+[2025.04.09-09.24.37:297][172]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 3600.0
+[2025.04.09-09.24.37:486][181]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 3700.0
+[2025.04.09-09.24.37:656][189]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 3800.0
+[2025.04.09-09.24.37:845][198]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 3900.0
+[2025.04.09-09.24.38:015][206]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 4000.0
+[2025.04.09-09.24.38:188][214]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] 4100.0
+[2025.04.09-09.24.39:279][266]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] Right
+[2025.04.09-09.24.42:388][409]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] Left
+[2025.04.09-09.24.43:293][452]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] Right
+[2025.04.09-09.24.44:079][487]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-09.24.44:079][487]LogWorld: BeginTearingDown for /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-09.24.44:085][487]LogWorld: UWorld::CleanupWorld for Dolby_Test, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-09.24.44:086][487]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.24.44:086][487]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test
+[2025.04.09-09.24.44:090][487]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.09-09.24.44:094][487]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.24.44:117][487]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.04.09-09.24.44:117][487]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 50
+[2025.04.09-09.24.44:118][487]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=50
+[2025.04.09-09.24.44:120][487]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=50
+[2025.04.09-09.24.44:125][487]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-09.24.44:134][487]LogUObjectHash: Compacting FUObjectHashTables data took   1.31ms
+[2025.04.09-09.24.44:180][488]LogPlayLevel: Display: Destroying online subsystem :Context_59
+[2025.04.09-09.24.51:354][773]LogUObjectHash: Compacting FUObjectHashTables data took   0.98ms
+[2025.04.09-09.24.51:548][773]LogStall: Shutdown...
+[2025.04.09-09.24.51:548][773]LogStall: Shutdown complete.
+[2025.04.09-09.24.51:586][773]LogWorld: UWorld::CleanupWorld for World_2, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-09.24.51:586][773]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.24.51:638][773]LogSlate: Window 'BP_ThirdPersonCharacter' being destroyed
+[2025.04.09-09.24.51:776][773]LogActorComponent: UnregisterComponent: (/Engine/Transient.EditorFloorComp) Not registered. Aborting.
+[2025.04.09-09.24.51:776][773]LogWorld: UWorld::CleanupWorld for World_4, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-09.24.51:777][773]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.24.51:844][773]LogSlate: Window 'MyProject - Unreal Editor' being destroyed
+[2025.04.09-09.24.51:946][773]LogUObjectHash: Compacting FUObjectHashTables data took   0.88ms
+[2025.04.09-09.24.51:961][773]Cmd: QUIT_EDITOR
+[2025.04.09-09.24.51:961][774]LogCore: Engine exit requested (reason: UUnrealEdEngine::CloseEditor())
+[2025.04.09-09.24.51:967][774]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2025.04.09-09.24.51:968][774]LogStaticMesh: Abandoning remaining async distance field tasks for shutdown
+[2025.04.09-09.24.51:968][774]LogStaticMesh: Abandoning remaining async card representation tasks for shutdown
+[2025.04.09-09.24.51:976][774]LogWorld: UWorld::CleanupWorld for Dolby_Test, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-09.24.51:977][774]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.24.51:977][774]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Map/Dolby_Test.Dolby_Test
+[2025.04.09-09.24.51:990][774]LogStylusInput: Shutting down StylusInput subsystem.
+[2025.04.09-09.24.51:991][774]LogLevelSequenceEditor: LevelSequenceEditor subsystem deinitialized.
+[2025.04.09-09.24.51:995][774]LogWorld: UWorld::CleanupWorld for World_7, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-09.24.51:995][774]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.24.51:997][774]LogWorld: UWorld::CleanupWorld for World_9, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-09.24.51:997][774]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.24.52:000][774]LogWorld: UWorld::CleanupWorld for World_8, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-09.24.52:000][774]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.24.52:002][774]LogWorld: UWorld::CleanupWorld for World_1, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-09.24.52:002][774]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.24.52:003][774]LogWorld: UWorld::CleanupWorld for World_0, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-09.24.52:003][774]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.24.52:005][774]LogWorld: UWorld::CleanupWorld for World_5, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-09.24.52:006][774]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.24.52:007][774]LogWorld: UWorld::CleanupWorld for World_6, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-09.24.52:007][774]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-09.24.52:013][774]LogStudioTelemetry: Ended StudioTelemetry Session
+[2025.04.09-09.24.52:022][774]LogAnalytics: Display: [UEEditor.Rocket.Release] Destroying ET Analytics provider
+[2025.04.09-09.24.52:022][774]LogAnalytics: Display: [UEEditor.Rocket.Release] Ended ET Analytics provider session
+[2025.04.09-09.24.52:022][774]LogAnalytics: Display: [UEEditor.Rocket.Release] Destroyed ET Analytics provider
+[2025.04.09-09.24.53:018][774]LogAudio: Display: Beginning Audio Device Manager Shutdown (Module: AudioMixerXAudio2)...
+[2025.04.09-09.24.53:018][774]LogAudio: Display: Destroying 1 Remaining Audio Device(s)...
+[2025.04.09-09.24.53:018][774]LogAudio: Display: Audio Device unregistered from world 'Dolby_Test'.
+[2025.04.09-09.24.53:018][774]LogAudio: Display: Shutting down audio device while 1 references to it are still alive. For more information, compile with INSTRUMENT_AUDIODEVICE_HANDLES.
+[2025.04.09-09.24.53:020][774]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=1
+[2025.04.09-09.24.53:022][774]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=1
+[2025.04.09-09.24.53:028][774]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID -1
+[2025.04.09-09.24.53:028][774]LogAudio: Display: Audio Device Manager Shutdown
+[2025.04.09-09.24.53:031][774]LogWindowsTextInputMethodSystem: Activated input method: 한국어(대한민국) - Microsoft 입력기 (TSF IME).
+[2025.04.09-09.24.53:033][774]LogSlate: Slate User Destroyed.  User Index 0, Is Virtual User: 0
+[2025.04.09-09.24.53:034][774]LogExit: Preparing to exit.
+[2025.04.09-09.24.54:271][774]LogUObjectHash: Compacting FUObjectHashTables data took   0.95ms
+[2025.04.09-09.24.54:274][774]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.add_controls_for_selected_options' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-09.24.54:274][774]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.add_controls_for_selected' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-09.24.54:274][774]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_null_above_selected_PY.add_null_above_selected' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-09.24.54:274][774]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_rotation' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-09.24.54:274][774]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_all' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-09.24.54:274][774]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_x' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-09.24.54:274][774]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_y' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-09.24.54:274][774]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_z' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-09.24.54:274][774]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_rotation' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-09.24.54:274][774]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_scale' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-09.24.54:274][774]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.search_replace_name_dialog' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-09.24.54:274][774]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.search_replace_entry' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-09.24.54:274][774]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.add_prefix_dialog' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-09.24.54:274][774]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.add_prefix_entry' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-09.24.54:274][774]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.add_suffix_dialog' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-09.24.54:274][774]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.add_suffix_entry' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-09.24.54:274][774]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.do_rename_dialog' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-09.24.54:274][774]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.do_rename_entry' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-09.24.54:274][774]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/set_bone_reference_pose_PY.set_bone_reference_pose' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-09.24.54:274][774]LogPython: Display: Object '/ControlRig/Python/ControlRigWorkflows/workflow_fbik_import_ik_rig_PY.import_ik_rig_options' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-09.24.54:274][774]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.ControlOutputFormat' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-09.24.55:063][774]LogEditorDataStorage: Deinitializing
+[2025.04.09-09.24.55:212][774]LogDemo: Cleaned up 0 splitscreen connections, owner deletion: enabled
+[2025.04.09-09.24.55:233][774]LogExit: Editor shut down
+[2025.04.09-09.24.55:235][774]LogExit: Transaction tracking system shut down
+[2025.04.09-09.24.55:453][774]LogExit: Object subsystem successfully closed.
+[2025.04.09-09.24.55:465][774]LogShaderCompilers: Display: Shaders left to compile 0
+[2025.04.09-09.24.56:561][774]LogMemoryProfiler: Shutdown
+[2025.04.09-09.24.56:562][774]LogNetworkingProfiler: Shutdown
+[2025.04.09-09.24.56:562][774]LoadingProfiler: Shutdown
+[2025.04.09-09.24.56:563][774]LogTimingProfiler: Shutdown
+[2025.04.09-09.24.56:587][774]LogWwiseSoundEngine: Display: Unloading WwiseAuthoring
+[2025.04.09-09.24.56:613][774]LogWwiseNiagara: Shutting down default Niagara.
+[2025.04.09-09.24.56:886][774]LogLoad: Skipping reloading missing WwiseSoundEngine module: Exiting.
+[2025.04.09-09.24.56:895][774]LogAkAudio: Audiokinetic Audio Device terminated.
+[2025.04.09-09.24.56:895][774]LogWwiseConcurrency: Shutting down default Concurrency.
+[2025.04.09-09.24.56:895][774]LogWwiseProcessing: Shutting down default Processing.
+[2025.04.09-09.24.56:895][774]LogWwiseResourceLoader: Shutting down default Resource Loader.
+[2025.04.09-09.24.56:895][774]LogWwiseProjectDatabase: Shutting down default Project Database.
+[2025.04.09-09.24.56:895][774]LogWwiseResourceCooker: Shutting down default Resource Cooker.
+[2025.04.09-09.24.56:895][774]LogWwiseSoundEngine: Display: Unloading WwiseSoundEngine
+[2025.04.09-09.24.56:949][774]LogChaosDD: Chaos Debug Draw Shutdown
+[2025.04.09-09.24.56:967][774]LogHttp: Warning: [FHttpManager::Shutdown] Unbinding delegates for 1 outstanding Http Requests:
+[2025.04.09-09.24.56:967][774]LogHttp: Warning: 	verb=[POST] url=[https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7B329405DE-4A7F-300F-7567-7DBF42A80865%7D&AppID=UEEditor.Rocket.Release&AppVersion=5.5.4-40574608%2B%2B%2BUE5%2BRelease-5.5&UserID=6715a4d5406098f31747a09855269478%7C447876d13c6a456983c9adcc6ec8fc90%7Ca860906c-152b-46ef-af3d-66977d27aa28&AppEnvironment=datacollector-binary&UploadType=eteventstream] refs=[2] status=Processing
+[2025.04.09-09.24.58:006][774]LogEOSSDK: FEOSSDKManager::Shutdown EOS_Shutdown Result=[EOS_Success]
+[2025.04.09-09.24.58:012][774]LogStudioTelemetry: Display: Shutdown StudioTelemetry Module
+[2025.04.09-09.24.58:012][774]LogNFORDenoise: NFORDenoise function shutting down
+[2025.04.09-09.24.58:014][774]RenderDocPlugin: plugin has been unloaded.
+[2025.04.09-09.24.58:019][774]LogXGEController: Cleaning working directory: C:/Users/lbasiuml/AppData/Local/Temp/UnrealXGEWorkingDir/
+[2025.04.09-09.24.58:025][774]LogIris: FNetObjectFactoryRegistry::UnregisterFactory is unregistering factory: None name: NetActorFactory id: 0
+[2025.04.09-09.24.58:025][774]LogIris: FNetObjectFactoryRegistry::UnregisterFactory is unregistering factory: None name: NetSubObjectFactory id: 1
+[2025.04.09-09.24.58:025][774]LogPakFile: Destroying PakPlatformFile
+[2025.04.09-09.24.58:283][774]LogD3D12RHI: ~FD3D12DynamicRHI
+[2025.04.09-09.24.58:334][774]LogExit: Exiting.
+[2025.04.09-09.24.58:359][774]Log file closed, 04/09/25 18:24:58
