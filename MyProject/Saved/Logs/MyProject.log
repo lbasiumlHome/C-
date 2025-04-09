@@ -7866,3 +7866,1103 @@ Script call stack:
 [2025.04.09-13.02.53:430][  7]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
 [2025.04.09-13.02.53:430][  7]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
 [2025.04.09-13.02.53:434][  7]AssetCheck: /Game/BP/TextinPut Validating asset
+[2025.04.09-13.04.32:452][933]LogSlate: Window 'BP_ThirdPersonCharacter' being destroyed
+[2025.04.09-13.04.32:458][933]LogSlate: Window 'BP_ThirdPersonCharacter' being destroyed
+[2025.04.09-13.04.32:478][933]LogWorld: UWorld::CleanupWorld for World_60, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-13.04.32:478][933]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.04.32:483][933]LogWorld: UWorld::CleanupWorld for World_59, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-13.04.32:484][933]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.04.32:551][933]LogWorld: UWorld::CleanupWorld for World_61, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-13.04.32:551][933]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.04.33:006][933]LogUObjectHash: Compacting FUObjectHashTables data took   1.23ms
+[2025.04.09-13.05.05:482][798]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/BP/TriggerWidgetChange.TriggerWidgetChange
+[2025.04.09-13.05.05:482][798]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_67
+[2025.04.09-13.05.10:627][143]LogSlate: Window 'TriggerWidgetChange' being destroyed
+[2025.04.09-13.05.10:632][143]LogSlate: Window 'TriggerWidgetChange' being destroyed
+[2025.04.09-13.05.10:635][143]LogWorld: UWorld::CleanupWorld for World_67, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-13.05.10:635][143]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.05.10:769][143]LogUObjectHash: Compacting FUObjectHashTables data took   0.87ms
+[2025.04.09-13.05.11:590][222]LogAssetEditorSubsystem: Opening Asset editor for WidgetBlueprint /Game/BP/TextinPut.TextinPut
+[2025.04.09-13.05.11:591][222]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_68
+[2025.04.09-13.05.11:607][222]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_69
+[2025.04.09-13.05.19:164][775]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 8806.437500
+[2025.04.09-13.05.19:397][793]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.04.09-13.05.19:397][793]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 8806.658203, Update Interval: 333.983582
+[2025.04.09-13.06.04:333][617]LogUObjectHash: Compacting FUObjectHashTables data took   1.08ms
+[2025.04.09-13.06.05:353][685]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.09-13.06.05:401][685]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/BP/TextinPut] ([2] browsable assets)...
+[2025.04.09-13.06.05:405][685]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/BP/TextinPut.TextinPut]
+[2025.04.09-13.06.05:405][685]OBJ SavePackage: Finished generating thumbnails for package [/Game/BP/TextinPut]
+[2025.04.09-13.06.05:405][685]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/BP/TextinPut" FILE="../../../../Dolby_02/Dolby04/Dolby04/MyProject/Content/BP/TextinPut.uasset" SILENT=true
+[2025.04.09-13.06.05:416][685]LogSavePackage: Moving output files for package: /Game/BP/TextinPut
+[2025.04.09-13.06.05:416][685]LogSavePackage: Moving '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Saved/TextinPut526905C44C4B45080A9E1791541A56ED.tmp' to '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Content/BP/TextinPut.uasset'
+[2025.04.09-13.06.05:425][685]LogFileHelpers: InternalPromptForCheckoutAndSave took 72.094 ms (total: 5.08 sec)
+[2025.04.09-13.06.05:485][685]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.09-13.06.05:485][685]LogContentValidation: Enabled validators:
+[2025.04.09-13.06.05:485][685]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.09-13.06.05:485][685]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.09-13.06.05:485][685]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.09-13.06.05:485][685]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.09-13.06.05:485][685]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.09-13.06.05:485][685]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.09-13.06.05:488][685]AssetCheck: /Game/BP/TextinPut Validating asset
+[2025.04.09-13.06.09:072][906]LogContentBundle: [Dolby_Test(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.04.09-13.06.09:072][906]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' started...
+[2025.04.09-13.06.09:078][906]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' took 6.419 ms (total: 496.437 ms)
+[2025.04.09-13.06.09:079][906]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.09-13.06.09:079][906]LogPlayLevel: Creating play world package: /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-13.06.09:089][906]LogPlayLevel: PIE: StaticDuplicateObject took: (0.010208s)
+[2025.04.09-13.06.09:089][906]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Map/Dolby_Test.Dolby_Test to /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test (0.010239s)
+[2025.04.09-13.06.09:120][906]LogUObjectHash: Compacting FUObjectHashTables data took   0.98ms
+[2025.04.09-13.06.09:126][906]LogChaosDD: Creating Chaos Debug Draw Scene for world Dolby_Test
+[2025.04.09-13.06.09:127][906]LogWorldPartition: ULevel::OnLevelLoaded(Dolby_Test)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.04.09-13.06.09:127][906]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.04.09-13.06.09:127][906]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.04.09-13.06.09:127][906]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.04.09-13.06.09:134][906]LogWorldPartition: Display: WorldPartition initialize took 7.014 ms (total: 1.54 sec)
+[2025.04.09-13.06.09:134][906]LogPlayLevel: PIE: World Init took: (0.008478s)
+[2025.04.09-13.06.09:135][906]LogAudio: Display: Creating Audio Device:                 Id: 65, Scope: Unique, Realtime: True
+[2025.04.09-13.06.09:135][906]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.09-13.06.09:135][906]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.09-13.06.09:135][906]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.09-13.06.09:135][906]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.09-13.06.09:135][906]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.09-13.06.09:135][906]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.09-13.06.09:135][906]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.09-13.06.09:135][906]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.09-13.06.09:135][906]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.09-13.06.09:135][906]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.09-13.06.09:135][906]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.09-13.06.09:137][906]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.09-13.06.09:204][906]LogAudioMixer: Display: Using Audio Hardware Device 스피커(2- Sound BlasterX G5)
+[2025.04.09-13.06.09:204][906]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.09-13.06.09:204][906]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.09-13.06.09:204][906]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.09-13.06.09:205][906]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=65
+[2025.04.09-13.06.09:205][906]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=65
+[2025.04.09-13.06.09:207][906]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=65
+[2025.04.09-13.06.09:207][906]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=65
+[2025.04.09-13.06.09:207][906]LogInit: FAudioDevice initialized with ID 65.
+[2025.04.09-13.06.09:207][906]LogAudio: Display: Audio Device (ID: 65) registered with world 'Dolby_Test'.
+[2025.04.09-13.06.09:207][906]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 65
+[2025.04.09-13.06.09:210][906]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.04.09-13.06.09:211][906]LogWorld: Bringing World /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test up for play (max tick rate 0) at 2025.04.09-22.06.09
+[2025.04.09-13.06.09:212][906]LogWorld: Bringing up level for play took: 0.001262
+[2025.04.09-13.06.09:214][906]LogOnline: OSS: Created online subsystem instance for: :Context_92
+[2025.04.09-13.06.09:221][906]LogStreaming: Display: FlushAsyncLoading(5678,5677,5676,5675,5674,5673,5672,5671,5670,5669,5668,5667,5666,5665,5664,5663,5662,5661,5660,5659,5658,5657,5656,5655,5654,5653,5652,5651,5650,5649,5648,5647,5646,5645,5644,5643,5642,5641,5640,5639,5634,5635,5636,5637,5638,5632,5633,5620,5621,5622,5623,5624,5625,5626,5627,5628,5629,5630,5631,5619,5615,5616,5617,5618,5609,5610,5611,5612,5613,5614,5607,5608,5602,5603,5604,5605,5606): 77 QueuedPackages, 0 AsyncPackages
+[2025.04.09-13.06.09:758][906]PIE: Server logged in
+[2025.04.09-13.06.09:759][906]PIE: Play in editor total start time 0.687 seconds.
+[2025.04.09-13.06.09:781][907]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.06.09:782][907]LogBlueprintUserMessages: [T_Triggrt1_C_UAID_9C6B000690FF075D02_1659193937] Text
+[2025.04.09-13.06.11:010][968]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] Circle Start
+[2025.04.09-13.06.13:287][ 88]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.06.13:287][ 88]LogWorld: BeginTearingDown for /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-13.06.13:293][ 88]LogWorld: UWorld::CleanupWorld for Dolby_Test, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-13.06.13:294][ 88]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.06.13:294][ 88]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test
+[2025.04.09-13.06.13:299][ 88]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.09-13.06.13:302][ 88]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.06.13:324][ 88]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.04.09-13.06.13:325][ 88]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 65
+[2025.04.09-13.06.13:325][ 88]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=65
+[2025.04.09-13.06.13:327][ 88]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=65
+[2025.04.09-13.06.13:332][ 88]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.06.13:339][ 88]LogUObjectHash: Compacting FUObjectHashTables data took   1.19ms
+[2025.04.09-13.06.13:383][ 89]LogPlayLevel: Display: Destroying online subsystem :Context_92
+[2025.04.09-13.06.20:141][570]LogUObjectHash: Compacting FUObjectHashTables data took   0.95ms
+[2025.04.09-13.06.20:831][613]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.09-13.06.20:885][613]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/BP/TextinPut] ([2] browsable assets)...
+[2025.04.09-13.06.20:889][613]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/BP/TextinPut.TextinPut]
+[2025.04.09-13.06.20:889][613]OBJ SavePackage: Finished generating thumbnails for package [/Game/BP/TextinPut]
+[2025.04.09-13.06.20:889][613]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/BP/TextinPut" FILE="../../../../Dolby_02/Dolby04/Dolby04/MyProject/Content/BP/TextinPut.uasset" SILENT=true
+[2025.04.09-13.06.20:900][613]LogSavePackage: Moving output files for package: /Game/BP/TextinPut
+[2025.04.09-13.06.20:900][613]LogSavePackage: Moving '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Saved/TextinPutB4B33B7C48F99B308B2A1A9F9F98BFC1.tmp' to '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Content/BP/TextinPut.uasset'
+[2025.04.09-13.06.20:908][613]LogFileHelpers: InternalPromptForCheckoutAndSave took 77.238 ms (total: 5.15 sec)
+[2025.04.09-13.06.20:971][613]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.09-13.06.20:971][613]LogContentValidation: Enabled validators:
+[2025.04.09-13.06.20:971][613]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.09-13.06.20:971][613]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.09-13.06.20:971][613]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.09-13.06.20:971][613]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.09-13.06.20:971][613]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.09-13.06.20:971][613]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.09-13.06.20:975][613]AssetCheck: /Game/BP/TextinPut Validating asset
+[2025.04.09-13.06.22:751][729]LogContentBundle: [Dolby_Test(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.04.09-13.06.22:752][729]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' started...
+[2025.04.09-13.06.22:758][729]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' took 6.594 ms (total: 503.032 ms)
+[2025.04.09-13.06.22:758][729]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.09-13.06.22:759][729]LogPlayLevel: Creating play world package: /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-13.06.22:769][729]LogPlayLevel: PIE: StaticDuplicateObject took: (0.010277s)
+[2025.04.09-13.06.22:769][729]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Map/Dolby_Test.Dolby_Test to /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test (0.010320s)
+[2025.04.09-13.06.22:792][729]LogUObjectHash: Compacting FUObjectHashTables data took   1.04ms
+[2025.04.09-13.06.22:798][729]LogChaosDD: Creating Chaos Debug Draw Scene for world Dolby_Test
+[2025.04.09-13.06.22:800][729]LogWorldPartition: ULevel::OnLevelLoaded(Dolby_Test)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.04.09-13.06.22:800][729]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.04.09-13.06.22:800][729]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.04.09-13.06.22:800][729]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.04.09-13.06.22:808][729]LogWorldPartition: Display: WorldPartition initialize took 8.109 ms (total: 1.55 sec)
+[2025.04.09-13.06.22:808][729]LogPlayLevel: PIE: World Init took: (0.009661s)
+[2025.04.09-13.06.22:809][729]LogAudio: Display: Creating Audio Device:                 Id: 66, Scope: Unique, Realtime: True
+[2025.04.09-13.06.22:809][729]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.09-13.06.22:809][729]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.09-13.06.22:809][729]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.09-13.06.22:809][729]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.09-13.06.22:809][729]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.09-13.06.22:809][729]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.09-13.06.22:809][729]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.09-13.06.22:809][729]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.09-13.06.22:809][729]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.09-13.06.22:809][729]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.09-13.06.22:809][729]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.09-13.06.22:811][729]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.09-13.06.22:882][729]LogAudioMixer: Display: Using Audio Hardware Device 스피커(2- Sound BlasterX G5)
+[2025.04.09-13.06.22:882][729]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.09-13.06.22:882][729]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.09-13.06.22:882][729]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.09-13.06.22:883][729]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=66
+[2025.04.09-13.06.22:883][729]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=66
+[2025.04.09-13.06.22:886][729]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=66
+[2025.04.09-13.06.22:886][729]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=66
+[2025.04.09-13.06.22:886][729]LogInit: FAudioDevice initialized with ID 66.
+[2025.04.09-13.06.22:886][729]LogAudio: Display: Audio Device (ID: 66) registered with world 'Dolby_Test'.
+[2025.04.09-13.06.22:886][729]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 66
+[2025.04.09-13.06.22:889][729]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.04.09-13.06.22:891][729]LogWorld: Bringing World /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test up for play (max tick rate 0) at 2025.04.09-22.06.22
+[2025.04.09-13.06.22:891][729]LogWorld: Bringing up level for play took: 0.001826
+[2025.04.09-13.06.22:893][729]LogOnline: OSS: Created online subsystem instance for: :Context_93
+[2025.04.09-13.06.22:901][729]LogStreaming: Display: FlushAsyncLoading(5755,5754,5753,5752,5751,5750,5749,5748,5747,5746,5745,5744,5743,5742,5741,5740,5739,5738,5737,5736,5735,5734,5733,5732,5731,5730,5729,5728,5727,5726,5725,5724,5723,5722,5721,5720,5719,5718,5717,5716,5714,5715,5709,5710,5711,5712,5713,5697,5698,5699,5700,5701,5702,5703,5704,5705,5706,5707,5708,5693,5694,5695,5696,5692,5690,5691,5684,5685,5686,5687,5688,5689,5679,5680,5681,5682,5683): 77 QueuedPackages, 0 AsyncPackages
+[2025.04.09-13.06.23:045][729]PIE: Server logged in
+[2025.04.09-13.06.23:046][729]PIE: Play in editor total start time 0.295 seconds.
+[2025.04.09-13.06.23:049][729]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.06.23:050][729]LogBlueprintUserMessages: [T_Triggrt1_C_UAID_9C6B000690FF075D02_1659193937] Text
+[2025.04.09-13.06.23:508][756]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] Circle Start
+[2025.04.09-13.07.02:920][637]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.07.02:920][637]LogWorld: BeginTearingDown for /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-13.07.02:927][637]LogWorld: UWorld::CleanupWorld for Dolby_Test, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-13.07.02:927][637]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.07.02:928][637]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test
+[2025.04.09-13.07.02:933][637]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.09-13.07.02:938][637]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.07.02:967][637]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.04.09-13.07.02:968][637]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 66
+[2025.04.09-13.07.02:968][637]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=66
+[2025.04.09-13.07.02:970][637]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=66
+[2025.04.09-13.07.02:976][637]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.07.02:988][637]LogUObjectHash: Compacting FUObjectHashTables data took   1.45ms
+[2025.04.09-13.07.03:030][638]LogPlayLevel: Display: Destroying online subsystem :Context_93
+[2025.04.09-13.07.06:845][955]LogUObjectHash: Compacting FUObjectHashTables data took   1.08ms
+[2025.04.09-13.07.07:637][  8]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.09-13.07.07:668][  8]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/BP/TextinPut] ([2] browsable assets)...
+[2025.04.09-13.07.07:673][  8]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/BP/TextinPut.TextinPut]
+[2025.04.09-13.07.07:673][  8]OBJ SavePackage: Finished generating thumbnails for package [/Game/BP/TextinPut]
+[2025.04.09-13.07.07:673][  8]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/BP/TextinPut" FILE="../../../../Dolby_02/Dolby04/Dolby04/MyProject/Content/BP/TextinPut.uasset" SILENT=true
+[2025.04.09-13.07.07:685][  8]LogSavePackage: Moving output files for package: /Game/BP/TextinPut
+[2025.04.09-13.07.07:685][  8]LogSavePackage: Moving '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Saved/TextinPut0B22928244F0E3749ABE899180D59B54.tmp' to '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Content/BP/TextinPut.uasset'
+[2025.04.09-13.07.07:694][  8]LogFileHelpers: InternalPromptForCheckoutAndSave took 56.951 ms (total: 5.21 sec)
+[2025.04.09-13.07.07:752][  8]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.09-13.07.07:752][  8]LogContentValidation: Enabled validators:
+[2025.04.09-13.07.07:752][  8]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.09-13.07.07:752][  8]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.09-13.07.07:752][  8]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.09-13.07.07:752][  8]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.09-13.07.07:752][  8]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.09-13.07.07:752][  8]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.09-13.07.07:757][  8]AssetCheck: /Game/BP/TextinPut Validating asset
+[2025.04.09-13.07.09:643][151]LogContentBundle: [Dolby_Test(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.04.09-13.07.09:643][151]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' started...
+[2025.04.09-13.07.09:649][151]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' took 6.610 ms (total: 509.642 ms)
+[2025.04.09-13.07.09:649][151]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.09-13.07.09:650][151]LogPlayLevel: Creating play world package: /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-13.07.09:659][151]LogPlayLevel: PIE: StaticDuplicateObject took: (0.009625s)
+[2025.04.09-13.07.09:659][151]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Map/Dolby_Test.Dolby_Test to /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test (0.009662s)
+[2025.04.09-13.07.09:674][151]LogUObjectHash: Compacting FUObjectHashTables data took   1.13ms
+[2025.04.09-13.07.09:680][151]LogChaosDD: Creating Chaos Debug Draw Scene for world Dolby_Test
+[2025.04.09-13.07.09:681][151]LogWorldPartition: ULevel::OnLevelLoaded(Dolby_Test)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.04.09-13.07.09:681][151]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.04.09-13.07.09:681][151]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.04.09-13.07.09:681][151]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.04.09-13.07.09:688][151]LogWorldPartition: Display: WorldPartition initialize took 6.838 ms (total: 1.56 sec)
+[2025.04.09-13.07.09:688][151]LogPlayLevel: PIE: World Init took: (0.008321s)
+[2025.04.09-13.07.09:689][151]LogAudio: Display: Creating Audio Device:                 Id: 67, Scope: Unique, Realtime: True
+[2025.04.09-13.07.09:689][151]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.09-13.07.09:689][151]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.09-13.07.09:689][151]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.09-13.07.09:689][151]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.09-13.07.09:689][151]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.09-13.07.09:689][151]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.09-13.07.09:689][151]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.09-13.07.09:689][151]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.09-13.07.09:689][151]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.09-13.07.09:689][151]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.09-13.07.09:689][151]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.09-13.07.09:691][151]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.09-13.07.09:769][151]LogAudioMixer: Display: Using Audio Hardware Device 스피커(2- Sound BlasterX G5)
+[2025.04.09-13.07.09:769][151]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.09-13.07.09:769][151]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.09-13.07.09:769][151]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.09-13.07.09:769][151]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=67
+[2025.04.09-13.07.09:769][151]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=67
+[2025.04.09-13.07.09:772][151]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=67
+[2025.04.09-13.07.09:772][151]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=67
+[2025.04.09-13.07.09:772][151]LogInit: FAudioDevice initialized with ID 67.
+[2025.04.09-13.07.09:772][151]LogAudio: Display: Audio Device (ID: 67) registered with world 'Dolby_Test'.
+[2025.04.09-13.07.09:772][151]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 67
+[2025.04.09-13.07.09:775][151]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.04.09-13.07.09:776][151]LogWorld: Bringing World /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test up for play (max tick rate 0) at 2025.04.09-22.07.09
+[2025.04.09-13.07.09:776][151]LogWorld: Bringing up level for play took: 0.001420
+[2025.04.09-13.07.09:779][151]LogOnline: OSS: Created online subsystem instance for: :Context_94
+[2025.04.09-13.07.09:786][151]LogStreaming: Display: FlushAsyncLoading(5832,5831,5830,5829,5828,5827,5826,5825,5824,5823,5822,5821,5820,5819,5818,5817,5816,5815,5814,5813,5812,5811,5810,5809,5808,5807,5806,5805,5804,5803,5802,5801,5800,5799,5798,5797,5796,5795,5794,5793,5789,5790,5791,5792,5787,5788,5775,5776,5777,5778,5779,5780,5781,5782,5783,5784,5785,5786,5770,5771,5772,5773,5774,5768,5769,5767,5761,5762,5763,5764,5765,5766,5756,5757,5758,5759,5760): 77 QueuedPackages, 0 AsyncPackages
+[2025.04.09-13.07.09:922][151]PIE: Server logged in
+[2025.04.09-13.07.09:923][151]PIE: Play in editor total start time 0.28 seconds.
+[2025.04.09-13.07.09:945][152]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.07.09:946][152]LogBlueprintUserMessages: [T_Triggrt1_C_UAID_9C6B000690FF075D02_1659193937] Text
+[2025.04.09-13.07.11:539][255]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] Circle Start
+[2025.04.09-13.07.15:354][413]LogBlueprintUserMessages: [TextinPut_C_0] 50.0
+[2025.04.09-13.07.15:355][413]LogBlueprintUserMessages: [TextinPut_C_0] 50.0
+[2025.04.09-13.07.22:365][741]LogBlueprintUserMessages: [TextinPut_C_0] 500.0
+[2025.04.09-13.07.26:681][964]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.07.26:681][964]LogWorld: BeginTearingDown for /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-13.07.26:688][964]LogWorld: UWorld::CleanupWorld for Dolby_Test, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-13.07.26:688][964]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.07.26:688][964]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test
+[2025.04.09-13.07.26:696][964]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.09-13.07.26:701][964]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.07.26:723][964]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.04.09-13.07.26:723][964]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 67
+[2025.04.09-13.07.26:724][964]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=67
+[2025.04.09-13.07.26:726][964]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=67
+[2025.04.09-13.07.26:731][964]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.07.26:738][964]LogUObjectHash: Compacting FUObjectHashTables data took   1.16ms
+[2025.04.09-13.07.26:780][965]LogPlayLevel: Display: Destroying online subsystem :Context_94
+[2025.04.09-13.07.55:132][881]LogUObjectHash: Compacting FUObjectHashTables data took   0.94ms
+[2025.04.09-13.07.56:024][941]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.09-13.07.56:071][941]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/BP/TextinPut] ([2] browsable assets)...
+[2025.04.09-13.07.56:075][941]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/BP/TextinPut.TextinPut]
+[2025.04.09-13.07.56:075][941]OBJ SavePackage: Finished generating thumbnails for package [/Game/BP/TextinPut]
+[2025.04.09-13.07.56:075][941]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/BP/TextinPut" FILE="../../../../Dolby_02/Dolby04/Dolby04/MyProject/Content/BP/TextinPut.uasset" SILENT=true
+[2025.04.09-13.07.56:084][941]LogSavePackage: Moving output files for package: /Game/BP/TextinPut
+[2025.04.09-13.07.56:085][941]LogSavePackage: Moving '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Saved/TextinPut6CD469FF470E25F1AD646CB7B26E4CF2.tmp' to '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Content/BP/TextinPut.uasset'
+[2025.04.09-13.07.56:092][941]LogFileHelpers: InternalPromptForCheckoutAndSave took 67.903 ms (total: 5.28 sec)
+[2025.04.09-13.07.56:153][941]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.09-13.07.56:153][941]LogContentValidation: Enabled validators:
+[2025.04.09-13.07.56:153][941]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.09-13.07.56:153][941]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.09-13.07.56:153][941]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.09-13.07.56:153][941]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.09-13.07.56:153][941]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.09-13.07.56:153][941]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.09-13.07.56:156][941]AssetCheck: /Game/BP/TextinPut Validating asset
+[2025.04.09-13.07.59:248][121]LogContentBundle: [Dolby_Test(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.04.09-13.07.59:248][121]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' started...
+[2025.04.09-13.07.59:255][121]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' took 6.314 ms (total: 515.957 ms)
+[2025.04.09-13.07.59:255][121]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.09-13.07.59:255][121]LogPlayLevel: Creating play world package: /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-13.07.59:265][121]LogPlayLevel: PIE: StaticDuplicateObject took: (0.009687s)
+[2025.04.09-13.07.59:265][121]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Map/Dolby_Test.Dolby_Test to /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test (0.009718s)
+[2025.04.09-13.07.59:280][121]LogUObjectHash: Compacting FUObjectHashTables data took   0.99ms
+[2025.04.09-13.07.59:286][121]LogChaosDD: Creating Chaos Debug Draw Scene for world Dolby_Test
+[2025.04.09-13.07.59:287][121]LogWorldPartition: ULevel::OnLevelLoaded(Dolby_Test)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.04.09-13.07.59:287][121]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.04.09-13.07.59:287][121]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.04.09-13.07.59:287][121]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.04.09-13.07.59:294][121]LogWorldPartition: Display: WorldPartition initialize took 6.656 ms (total: 1.56 sec)
+[2025.04.09-13.07.59:294][121]LogPlayLevel: PIE: World Init took: (0.008055s)
+[2025.04.09-13.07.59:294][121]LogAudio: Display: Creating Audio Device:                 Id: 68, Scope: Unique, Realtime: True
+[2025.04.09-13.07.59:294][121]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.09-13.07.59:294][121]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.09-13.07.59:294][121]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.09-13.07.59:294][121]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.09-13.07.59:294][121]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.09-13.07.59:294][121]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.09-13.07.59:294][121]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.09-13.07.59:294][121]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.09-13.07.59:294][121]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.09-13.07.59:294][121]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.09-13.07.59:294][121]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.09-13.07.59:297][121]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.09-13.07.59:356][121]LogAudioMixer: Display: Using Audio Hardware Device 스피커(2- Sound BlasterX G5)
+[2025.04.09-13.07.59:356][121]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.09-13.07.59:356][121]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.09-13.07.59:356][121]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.09-13.07.59:357][121]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=68
+[2025.04.09-13.07.59:357][121]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=68
+[2025.04.09-13.07.59:359][121]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=68
+[2025.04.09-13.07.59:359][121]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=68
+[2025.04.09-13.07.59:359][121]LogInit: FAudioDevice initialized with ID 68.
+[2025.04.09-13.07.59:359][121]LogAudio: Display: Audio Device (ID: 68) registered with world 'Dolby_Test'.
+[2025.04.09-13.07.59:359][121]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 68
+[2025.04.09-13.07.59:362][121]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.04.09-13.07.59:364][121]LogWorld: Bringing World /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test up for play (max tick rate 0) at 2025.04.09-22.07.59
+[2025.04.09-13.07.59:364][121]LogWorld: Bringing up level for play took: 0.001215
+[2025.04.09-13.07.59:366][121]LogOnline: OSS: Created online subsystem instance for: :Context_95
+[2025.04.09-13.07.59:372][121]LogStreaming: Display: FlushAsyncLoading(5909,5908,5907,5906,5905,5904,5903,5902,5901,5900,5899,5898,5897,5896,5895,5894,5893,5892,5891,5890,5889,5888,5887,5886,5885,5884,5883,5882,5881,5880,5879,5878,5877,5876,5875,5874,5873,5872,5871,5867,5868,5869,5870,5865,5866,5853,5854,5855,5856,5857,5858,5859,5860,5861,5862,5863,5864,5851,5852,5846,5847,5848,5849,5850,5845,5844,5838,5839,5840,5841,5842,5843,5833,5834,5835,5836,5837): 77 QueuedPackages, 0 AsyncPackages
+[2025.04.09-13.07.59:503][121]PIE: Server logged in
+[2025.04.09-13.07.59:504][121]PIE: Play in editor total start time 0.256 seconds.
+[2025.04.09-13.07.59:506][121]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.07.59:507][121]LogBlueprintUserMessages: [T_Triggrt1_C_UAID_9C6B000690FF075D02_1659193937] Text
+[2025.04.09-13.08.00:977][222]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] Circle Start
+[2025.04.09-13.08.13:003][706]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.08.13:003][706]LogWorld: BeginTearingDown for /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-13.08.13:010][706]LogWorld: UWorld::CleanupWorld for Dolby_Test, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-13.08.13:010][706]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.08.13:010][706]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test
+[2025.04.09-13.08.13:015][706]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.09-13.08.13:020][706]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.08.13:045][706]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.04.09-13.08.13:046][706]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 68
+[2025.04.09-13.08.13:046][706]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=68
+[2025.04.09-13.08.13:048][706]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=68
+[2025.04.09-13.08.13:054][706]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.08.13:066][706]LogUObjectHash: Compacting FUObjectHashTables data took   1.76ms
+[2025.04.09-13.08.13:121][707]LogPlayLevel: Display: Destroying online subsystem :Context_95
+[2025.04.09-13.08.18:833][154]LogUObjectHash: Compacting FUObjectHashTables data took   1.34ms
+[2025.04.09-13.08.21:266][324]LogContentBundle: [Dolby_Test(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.04.09-13.08.21:266][324]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' started...
+[2025.04.09-13.08.21:273][324]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' took 6.547 ms (total: 522.504 ms)
+[2025.04.09-13.08.21:273][324]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.09-13.08.21:273][324]LogPlayLevel: Creating play world package: /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-13.08.21:284][324]LogPlayLevel: PIE: StaticDuplicateObject took: (0.010318s)
+[2025.04.09-13.08.21:284][324]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Map/Dolby_Test.Dolby_Test to /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test (0.010349s)
+[2025.04.09-13.08.21:301][324]LogUObjectHash: Compacting FUObjectHashTables data took   0.98ms
+[2025.04.09-13.08.21:306][324]LogChaosDD: Creating Chaos Debug Draw Scene for world Dolby_Test
+[2025.04.09-13.08.21:308][324]LogWorldPartition: ULevel::OnLevelLoaded(Dolby_Test)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.04.09-13.08.21:308][324]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.04.09-13.08.21:308][324]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.04.09-13.08.21:308][324]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.04.09-13.08.21:315][324]LogWorldPartition: Display: WorldPartition initialize took 7.227 ms (total: 1.57 sec)
+[2025.04.09-13.08.21:315][324]LogPlayLevel: PIE: World Init took: (0.009023s)
+[2025.04.09-13.08.21:316][324]LogAudio: Display: Creating Audio Device:                 Id: 69, Scope: Unique, Realtime: True
+[2025.04.09-13.08.21:316][324]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.09-13.08.21:316][324]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.09-13.08.21:316][324]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.09-13.08.21:316][324]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.09-13.08.21:316][324]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.09-13.08.21:316][324]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.09-13.08.21:316][324]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.09-13.08.21:316][324]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.09-13.08.21:316][324]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.09-13.08.21:316][324]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.09-13.08.21:316][324]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.09-13.08.21:318][324]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.09-13.08.21:383][324]LogAudioMixer: Display: Using Audio Hardware Device 스피커(2- Sound BlasterX G5)
+[2025.04.09-13.08.21:383][324]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.09-13.08.21:384][324]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.09-13.08.21:384][324]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.09-13.08.21:384][324]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=69
+[2025.04.09-13.08.21:384][324]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=69
+[2025.04.09-13.08.21:386][324]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=69
+[2025.04.09-13.08.21:386][324]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=69
+[2025.04.09-13.08.21:386][324]LogInit: FAudioDevice initialized with ID 69.
+[2025.04.09-13.08.21:386][324]LogAudio: Display: Audio Device (ID: 69) registered with world 'Dolby_Test'.
+[2025.04.09-13.08.21:387][324]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 69
+[2025.04.09-13.08.21:389][324]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.04.09-13.08.21:391][324]LogWorld: Bringing World /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test up for play (max tick rate 0) at 2025.04.09-22.08.21
+[2025.04.09-13.08.21:391][324]LogWorld: Bringing up level for play took: 0.001183
+[2025.04.09-13.08.21:393][324]LogOnline: OSS: Created online subsystem instance for: :Context_96
+[2025.04.09-13.08.21:400][324]LogStreaming: Display: FlushAsyncLoading(5986,5985,5984,5983,5982,5981,5980,5979,5978,5977,5976,5975,5974,5973,5972,5971,5970,5969,5968,5967,5966,5965,5964,5963,5962,5961,5960,5959,5958,5957,5956,5955,5954,5953,5952,5951,5950,5949,5948,5947,5943,5944,5945,5946,5931,5932,5933,5934,5935,5936,5937,5938,5939,5940,5941,5942,5929,5930,5924,5925,5926,5927,5928,5922,5923,5921,5915,5916,5917,5918,5919,5920,5910,5911,5912,5913,5914): 77 QueuedPackages, 0 AsyncPackages
+[2025.04.09-13.08.21:532][324]PIE: Server logged in
+[2025.04.09-13.08.21:533][324]PIE: Play in editor total start time 0.267 seconds.
+[2025.04.09-13.08.21:535][324]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.08.21:536][324]LogBlueprintUserMessages: [T_Triggrt1_C_UAID_9C6B000690FF075D02_1659193937] Text
+[2025.04.09-13.08.23:567][462]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] Circle Start
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:869][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:907][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:908][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:908][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:908][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:908][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:908][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:908][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:908][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:908][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:947][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.24:948][509]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 1/2 of stale message segements from Sender=10.99.5.157:58722, Sequence=0
+[2025.04.09-13.08.32:107][823]LogBlueprintUserMessages: [TextinPut_C_0] 50.0
+[2025.04.09-13.08.36:144][ 45]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.08.36:144][ 45]LogWorld: BeginTearingDown for /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-13.08.36:152][ 45]LogWorld: UWorld::CleanupWorld for Dolby_Test, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-13.08.36:152][ 45]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.08.36:153][ 45]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test
+[2025.04.09-13.08.36:158][ 45]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.09-13.08.36:162][ 45]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.08.36:188][ 45]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.04.09-13.08.36:189][ 45]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 69
+[2025.04.09-13.08.36:189][ 45]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=69
+[2025.04.09-13.08.36:191][ 45]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=69
+[2025.04.09-13.08.36:196][ 45]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.08.36:205][ 45]LogUObjectHash: Compacting FUObjectHashTables data took   1.39ms
+[2025.04.09-13.08.36:253][ 46]LogPlayLevel: Display: Destroying online subsystem :Context_96
+[2025.04.09-13.08.55:104][373]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 5/6 of stale message segements from Sender=10.99.5.215:58592, Sequence=0
+[2025.04.09-13.08.55:104][373]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 5/6 of stale message segements from Sender=10.99.5.215:58592, Sequence=0
+[2025.04.09-13.08.55:104][373]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 5/6 of stale message segements from Sender=10.99.5.215:58592, Sequence=0
+[2025.04.09-13.08.55:104][373]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 5/6 of stale message segements from Sender=10.99.5.215:58592, Sequence=0
+[2025.04.09-13.08.55:104][373]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 5/6 of stale message segements from Sender=10.99.5.215:58592, Sequence=0
+[2025.04.09-13.08.55:104][373]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 5/6 of stale message segements from Sender=10.99.5.215:58592, Sequence=0
+[2025.04.09-13.08.55:104][373]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 5/6 of stale message segements from Sender=10.99.5.215:58592, Sequence=0
+[2025.04.09-13.08.55:104][373]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 5/6 of stale message segements from Sender=10.99.5.215:58592, Sequence=0
+[2025.04.09-13.08.55:104][373]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 5/6 of stale message segements from Sender=10.99.5.215:58592, Sequence=0
+[2025.04.09-13.08.55:104][373]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 5/6 of stale message segements from Sender=10.99.5.215:58592, Sequence=0
+[2025.04.09-13.08.55:104][373]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 5/6 of stale message segements from Sender=10.99.5.215:58592, Sequence=0
+[2025.04.09-13.08.55:104][373]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 5/6 of stale message segements from Sender=10.99.5.215:58592, Sequence=0
+[2025.04.09-13.08.55:104][373]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 5/6 of stale message segements from Sender=10.99.5.215:58592, Sequence=0
+[2025.04.09-13.08.55:104][373]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 5/6 of stale message segements from Sender=10.99.5.215:58592, Sequence=0
+[2025.04.09-13.08.55:104][373]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 5/6 of stale message segements from Sender=10.99.5.215:58592, Sequence=0
+[2025.04.09-13.08.55:104][373]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 5/6 of stale message segements from Sender=10.99.5.215:58592, Sequence=0
+[2025.04.09-13.08.55:104][373]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 5/6 of stale message segements from Sender=10.99.5.215:58592, Sequence=0
+[2025.04.09-13.08.55:148][376]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:148][376]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:148][376]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:148][376]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:148][376]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:148][376]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:148][376]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:148][376]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:148][376]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:148][376]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:148][376]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:148][376]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:148][376]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:148][376]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:148][376]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:148][376]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:148][376]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:148][376]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:157][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:157][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:157][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:158][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:158][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:158][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:158][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:158][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:158][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:158][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:158][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:158][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:158][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:158][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.5.166:61118, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:166][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:167][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:167][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:167][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:167][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:167][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:167][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:167][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:167][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:167][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:167][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:167][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:167][377]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:171][378]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:171][378]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:171][378]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:172][378]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:172][378]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:172][378]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:172][378]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:172][378]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:172][378]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:172][378]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:172][378]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:172][378]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:172][378]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:172][378]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:172][378]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:172][378]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:172][378]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:172][378]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:172][378]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:172][378]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:181][378]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 4/5 of stale message segements from Sender=10.99.4.59:54550, Sequence=0
+[2025.04.09-13.08.55:181][378]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 4/5 of stale message segements from Sender=10.99.4.59:54550, Sequence=0
+[2025.04.09-13.08.55:197][380]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:208][380]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:330][387]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 14/15 of stale message segements from Sender=10.99.4.127:59314, Sequence=0
+[2025.04.09-13.08.55:330][387]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 14/15 of stale message segements from Sender=10.99.4.127:59314, Sequence=0
+[2025.04.09-13.08.55:330][387]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 14/15 of stale message segements from Sender=10.99.4.127:59314, Sequence=0
+[2025.04.09-13.08.55:470][398]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 7/8 of stale message segements from Sender=10.99.4.193:55177, Sequence=0
+[2025.04.09-13.08.55:574][407]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 14/15 of stale message segements from Sender=10.99.4.127:59314, Sequence=0
+[2025.04.09-13.08.55:574][407]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 14/15 of stale message segements from Sender=10.99.4.127:59314, Sequence=0
+[2025.04.09-13.08.55:574][407]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 14/15 of stale message segements from Sender=10.99.4.127:59314, Sequence=0
+[2025.04.09-13.08.55:574][407]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 14/15 of stale message segements from Sender=10.99.4.127:59314, Sequence=0
+[2025.04.09-13.08.55:574][407]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 14/15 of stale message segements from Sender=10.99.4.127:59314, Sequence=0
+[2025.04.09-13.08.55:574][407]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 14/15 of stale message segements from Sender=10.99.4.127:59314, Sequence=0
+[2025.04.09-13.08.55:574][407]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 14/15 of stale message segements from Sender=10.99.4.127:59314, Sequence=0
+[2025.04.09-13.08.55:574][407]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 14/15 of stale message segements from Sender=10.99.4.127:59314, Sequence=0
+[2025.04.09-13.08.55:574][407]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 14/15 of stale message segements from Sender=10.99.4.127:59314, Sequence=0
+[2025.04.09-13.08.55:574][407]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 14/15 of stale message segements from Sender=10.99.4.127:59314, Sequence=0
+[2025.04.09-13.08.55:574][407]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 14/15 of stale message segements from Sender=10.99.4.127:59314, Sequence=0
+[2025.04.09-13.08.55:574][407]LogUdpMessaging: Warning: FUdpMessageProcessor::UpdateReassemblers Discarding 14/15 of stale message segements from Sender=10.99.4.127:59314, Sequence=0
+[2025.04.09-13.09.33:800][371]LogUObjectHash: Compacting FUObjectHashTables data took   1.15ms
+[2025.04.09-13.09.52:447][757]LogUObjectHash: Compacting FUObjectHashTables data took   1.16ms
+[2025.04.09-13.09.53:251][811]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.09-13.09.53:305][811]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/BP/TextinPut] ([2] browsable assets)...
+[2025.04.09-13.09.53:310][811]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/BP/TextinPut.TextinPut]
+[2025.04.09-13.09.53:310][811]OBJ SavePackage: Finished generating thumbnails for package [/Game/BP/TextinPut]
+[2025.04.09-13.09.53:310][811]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/BP/TextinPut" FILE="../../../../Dolby_02/Dolby04/Dolby04/MyProject/Content/BP/TextinPut.uasset" SILENT=true
+[2025.04.09-13.09.53:321][811]LogSavePackage: Moving output files for package: /Game/BP/TextinPut
+[2025.04.09-13.09.53:321][811]LogSavePackage: Moving '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Saved/TextinPut61968F28410E409BAFDEE5AB4C3A8A3E.tmp' to '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Content/BP/TextinPut.uasset'
+[2025.04.09-13.09.53:329][811]LogFileHelpers: InternalPromptForCheckoutAndSave took 78.120 ms (total: 5.36 sec)
+[2025.04.09-13.09.53:388][811]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.09-13.09.53:388][811]LogContentValidation: Enabled validators:
+[2025.04.09-13.09.53:388][811]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.09-13.09.53:388][811]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.09-13.09.53:388][811]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.09-13.09.53:388][811]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.09-13.09.53:388][811]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.09-13.09.53:388][811]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.09-13.09.53:391][811]AssetCheck: /Game/BP/TextinPut Validating asset
+[2025.04.09-13.09.56:100][971]LogContentBundle: [Dolby_Test(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.04.09-13.09.56:100][971]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' started...
+[2025.04.09-13.09.56:106][971]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' took 6.325 ms (total: 528.830 ms)
+[2025.04.09-13.09.56:106][971]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.09-13.09.56:107][971]LogPlayLevel: Creating play world package: /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-13.09.56:116][971]LogPlayLevel: PIE: StaticDuplicateObject took: (0.009676s)
+[2025.04.09-13.09.56:116][971]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Map/Dolby_Test.Dolby_Test to /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test (0.009709s)
+[2025.04.09-13.09.56:131][971]LogUObjectHash: Compacting FUObjectHashTables data took   0.98ms
+[2025.04.09-13.09.56:136][971]LogChaosDD: Creating Chaos Debug Draw Scene for world Dolby_Test
+[2025.04.09-13.09.56:138][971]LogWorldPartition: ULevel::OnLevelLoaded(Dolby_Test)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.04.09-13.09.56:138][971]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.04.09-13.09.56:138][971]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.04.09-13.09.56:138][971]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.04.09-13.09.56:144][971]LogWorldPartition: Display: WorldPartition initialize took 6.843 ms (total: 1.58 sec)
+[2025.04.09-13.09.56:145][971]LogPlayLevel: PIE: World Init took: (0.008321s)
+[2025.04.09-13.09.56:145][971]LogAudio: Display: Creating Audio Device:                 Id: 70, Scope: Unique, Realtime: True
+[2025.04.09-13.09.56:145][971]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.09-13.09.56:145][971]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.09-13.09.56:145][971]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.09-13.09.56:145][971]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.09-13.09.56:145][971]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.09-13.09.56:145][971]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.09-13.09.56:145][971]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.09-13.09.56:145][971]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.09-13.09.56:145][971]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.09-13.09.56:145][971]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.09-13.09.56:145][971]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.09-13.09.56:147][971]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.09-13.09.56:207][971]LogAudioMixer: Display: Using Audio Hardware Device 스피커(2- Sound BlasterX G5)
+[2025.04.09-13.09.56:207][971]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.09-13.09.56:207][971]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.09-13.09.56:207][971]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.09-13.09.56:208][971]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=70
+[2025.04.09-13.09.56:208][971]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=70
+[2025.04.09-13.09.56:210][971]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=70
+[2025.04.09-13.09.56:210][971]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=70
+[2025.04.09-13.09.56:210][971]LogInit: FAudioDevice initialized with ID 70.
+[2025.04.09-13.09.56:210][971]LogAudio: Display: Audio Device (ID: 70) registered with world 'Dolby_Test'.
+[2025.04.09-13.09.56:210][971]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 70
+[2025.04.09-13.09.56:213][971]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.04.09-13.09.56:215][971]LogWorld: Bringing World /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test up for play (max tick rate 0) at 2025.04.09-22.09.56
+[2025.04.09-13.09.56:215][971]LogWorld: Bringing up level for play took: 0.001451
+[2025.04.09-13.09.56:217][971]LogOnline: OSS: Created online subsystem instance for: :Context_97
+[2025.04.09-13.09.56:224][971]LogStreaming: Display: FlushAsyncLoading(6063,6062,6061,6060,6059,6058,6057,6056,6055,6054,6053,6052,6051,6050,6049,6048,6047,6046,6045,6044,6043,6042,6041,6040,6039,6038,6037,6036,6035,6034,6033,6032,6031,6030,6029,6028,6027,6026,6025,6024,6019,6020,6021,6022,6023,6007,6008,6009,6010,6011,6012,6013,6014,6015,6016,6017,6018,6005,6006,6004,6000,6001,6002,6003,5998,5999,5992,5993,5994,5995,5996,5997,5987,5988,5989,5990,5991): 77 QueuedPackages, 0 AsyncPackages
+[2025.04.09-13.09.56:354][971]PIE: Server logged in
+[2025.04.09-13.09.56:355][971]PIE: Play in editor total start time 0.256 seconds.
+[2025.04.09-13.09.56:357][971]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.09.56:358][971]LogBlueprintUserMessages: [T_Triggrt1_C_UAID_9C6B000690FF075D02_1659193937] Text
+[2025.04.09-13.09.57:411][ 46]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] Circle Start
+[2025.04.09-13.10.00:911][193]LogBlueprintUserMessages: [TextinPut_C_0] 50.0
+[2025.04.09-13.10.05:621][407]LogBlueprintUserMessages: [TextinPut_C_0] 70.0
+[2025.04.09-13.10.12:044][734]LogBlueprintUserMessages: [TextinPut_C_0] 500.0
+[2025.04.09-13.10.15:889][895]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.10.15:889][895]LogWorld: BeginTearingDown for /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-13.10.15:895][895]LogWorld: UWorld::CleanupWorld for Dolby_Test, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-13.10.15:896][895]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.10.15:896][895]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test
+[2025.04.09-13.10.15:900][895]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.09-13.10.15:903][895]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.10.15:925][895]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.04.09-13.10.15:925][895]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 70
+[2025.04.09-13.10.15:925][895]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=70
+[2025.04.09-13.10.15:927][895]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=70
+[2025.04.09-13.10.15:931][895]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.10.15:940][895]LogUObjectHash: Compacting FUObjectHashTables data took   1.12ms
+[2025.04.09-13.10.15:976][896]LogPlayLevel: Display: Destroying online subsystem :Context_97
+[2025.04.09-13.10.28:915][955]LogUObjectHash: Compacting FUObjectHashTables data took   0.88ms
+[2025.04.09-13.10.29:713][  7]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.09-13.10.29:772][  7]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/BP/TextinPut] ([2] browsable assets)...
+[2025.04.09-13.10.29:777][  7]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/BP/TextinPut.TextinPut]
+[2025.04.09-13.10.29:777][  7]OBJ SavePackage: Finished generating thumbnails for package [/Game/BP/TextinPut]
+[2025.04.09-13.10.29:777][  7]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/BP/TextinPut" FILE="../../../../Dolby_02/Dolby04/Dolby04/MyProject/Content/BP/TextinPut.uasset" SILENT=true
+[2025.04.09-13.10.29:787][  7]LogSavePackage: Moving output files for package: /Game/BP/TextinPut
+[2025.04.09-13.10.29:787][  7]LogSavePackage: Moving '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Saved/TextinPutF02D9EC04C28453C680FBA8096C14D13.tmp' to '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Content/BP/TextinPut.uasset'
+[2025.04.09-13.10.29:794][  7]LogFileHelpers: InternalPromptForCheckoutAndSave took 81.240 ms (total: 5.44 sec)
+[2025.04.09-13.10.29:839][  7]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.09-13.10.29:839][  7]LogContentValidation: Enabled validators:
+[2025.04.09-13.10.29:839][  7]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.09-13.10.29:839][  7]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.09-13.10.29:839][  7]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.09-13.10.29:839][  7]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.09-13.10.29:839][  7]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.09-13.10.29:839][  7]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.09-13.10.29:842][  7]AssetCheck: /Game/BP/TextinPut Validating asset
+[2025.04.09-13.10.33:140][236]LogContentBundle: [Dolby_Test(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.04.09-13.10.33:140][236]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' started...
+[2025.04.09-13.10.33:146][236]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' took 6.370 ms (total: 535.201 ms)
+[2025.04.09-13.10.33:147][236]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.09-13.10.33:147][236]LogPlayLevel: Creating play world package: /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-13.10.33:156][236]LogPlayLevel: PIE: StaticDuplicateObject took: (0.009511s)
+[2025.04.09-13.10.33:156][236]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Map/Dolby_Test.Dolby_Test to /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test (0.009540s)
+[2025.04.09-13.10.33:176][236]LogUObjectHash: Compacting FUObjectHashTables data took   0.92ms
+[2025.04.09-13.10.33:182][236]LogChaosDD: Creating Chaos Debug Draw Scene for world Dolby_Test
+[2025.04.09-13.10.33:184][236]LogWorldPartition: ULevel::OnLevelLoaded(Dolby_Test)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.04.09-13.10.33:184][236]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.04.09-13.10.33:184][236]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.04.09-13.10.33:184][236]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.04.09-13.10.33:190][236]LogWorldPartition: Display: WorldPartition initialize took 6.715 ms (total: 1.58 sec)
+[2025.04.09-13.10.33:190][236]LogPlayLevel: PIE: World Init took: (0.008049s)
+[2025.04.09-13.10.33:191][236]LogAudio: Display: Creating Audio Device:                 Id: 71, Scope: Unique, Realtime: True
+[2025.04.09-13.10.33:191][236]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.09-13.10.33:191][236]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.09-13.10.33:191][236]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.09-13.10.33:191][236]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.09-13.10.33:191][236]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.09-13.10.33:191][236]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.09-13.10.33:191][236]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.09-13.10.33:191][236]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.09-13.10.33:191][236]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.09-13.10.33:191][236]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.09-13.10.33:191][236]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.09-13.10.33:193][236]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.09-13.10.33:251][236]LogAudioMixer: Display: Using Audio Hardware Device 스피커(2- Sound BlasterX G5)
+[2025.04.09-13.10.33:252][236]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.09-13.10.33:252][236]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.09-13.10.33:252][236]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.09-13.10.33:252][236]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=71
+[2025.04.09-13.10.33:252][236]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=71
+[2025.04.09-13.10.33:254][236]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=71
+[2025.04.09-13.10.33:254][236]LogInit: FAudioDevice initialized with ID 71.
+[2025.04.09-13.10.33:254][236]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=71
+[2025.04.09-13.10.33:254][236]LogAudio: Display: Audio Device (ID: 71) registered with world 'Dolby_Test'.
+[2025.04.09-13.10.33:254][236]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 71
+[2025.04.09-13.10.33:257][236]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.04.09-13.10.33:258][236]LogWorld: Bringing World /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test up for play (max tick rate 0) at 2025.04.09-22.10.33
+[2025.04.09-13.10.33:258][236]LogWorld: Bringing up level for play took: 0.001249
+[2025.04.09-13.10.33:260][236]LogOnline: OSS: Created online subsystem instance for: :Context_98
+[2025.04.09-13.10.33:266][236]LogStreaming: Display: FlushAsyncLoading(6140,6139,6138,6137,6136,6135,6134,6133,6132,6131,6130,6129,6128,6127,6126,6125,6124,6123,6122,6121,6120,6119,6118,6117,6116,6115,6114,6113,6112,6111,6110,6109,6108,6107,6106,6105,6104,6103,6102,6101,6099,6100,6094,6095,6096,6097,6098,6090,6091,6092,6093,6078,6079,6080,6081,6082,6083,6084,6085,6086,6087,6088,6089,6077,6075,6076,6069,6070,6071,6072,6073,6074,6064,6065,6066,6067,6068): 77 QueuedPackages, 0 AsyncPackages
+[2025.04.09-13.10.33:396][236]PIE: Server logged in
+[2025.04.09-13.10.33:397][236]PIE: Play in editor total start time 0.257 seconds.
+[2025.04.09-13.10.33:399][236]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.10.33:400][236]LogBlueprintUserMessages: [T_Triggrt1_C_UAID_9C6B000690FF075D02_1659193937] Text
+[2025.04.09-13.10.34:016][271]LogBlueprintUserMessages: [BP_ThirdPersonCharacter_C_0] Circle Start
+[2025.04.09-13.10.36:834][406]LogBlueprintUserMessages: [TextinPut_C_0] 50.0
+[2025.04.09-13.10.38:611][510]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.10.38:611][510]LogWorld: BeginTearingDown for /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-13.10.38:617][510]LogWorld: UWorld::CleanupWorld for Dolby_Test, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-13.10.38:618][510]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.10.38:618][510]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test
+[2025.04.09-13.10.38:621][510]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.09-13.10.38:625][510]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.10.38:649][510]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.04.09-13.10.38:649][510]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 71
+[2025.04.09-13.10.38:649][510]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=71
+[2025.04.09-13.10.38:651][510]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=71
+[2025.04.09-13.10.38:655][510]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.10.38:662][510]LogUObjectHash: Compacting FUObjectHashTables data took   1.17ms
+[2025.04.09-13.10.38:700][511]LogPlayLevel: Display: Destroying online subsystem :Context_98
+[2025.04.09-13.10.48:050][112]LogEditorTransaction: Undo Drag and Drop Widget
+[2025.04.09-13.11.43:557][649]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 9190.824219
+[2025.04.09-13.11.43:816][668]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.04.09-13.11.43:816][668]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 9191.069336, Update Interval: 306.731171
+[2025.04.09-13.12.17:817][992]LogUObjectHash: Compacting FUObjectHashTables data took   1.10ms
+[2025.04.09-13.12.18:456][ 22]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.04.09-13.12.18:511][ 22]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/BP/TextinPut] ([2] browsable assets)...
+[2025.04.09-13.12.18:517][ 22]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/BP/TextinPut.TextinPut]
+[2025.04.09-13.12.18:517][ 22]OBJ SavePackage: Finished generating thumbnails for package [/Game/BP/TextinPut]
+[2025.04.09-13.12.18:517][ 22]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/BP/TextinPut" FILE="../../../../Dolby_02/Dolby04/Dolby04/MyProject/Content/BP/TextinPut.uasset" SILENT=true
+[2025.04.09-13.12.18:528][ 22]LogSavePackage: Moving output files for package: /Game/BP/TextinPut
+[2025.04.09-13.12.18:528][ 22]LogSavePackage: Moving '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Saved/TextinPut7111550B4F894112BF17F4B580453846.tmp' to '../../../../Dolby_02/Dolby04/Dolby04/MyProject/Content/BP/TextinPut.uasset'
+[2025.04.09-13.12.18:536][ 22]LogFileHelpers: InternalPromptForCheckoutAndSave took 79.313 ms (total: 5.52 sec)
+[2025.04.09-13.12.18:575][ 22]LogContentValidation: Display: Starting to validate 1 assets
+[2025.04.09-13.12.18:575][ 22]LogContentValidation: Enabled validators:
+[2025.04.09-13.12.18:575][ 22]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.04.09-13.12.18:575][ 22]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.04.09-13.12.18:575][ 22]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.04.09-13.12.18:575][ 22]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.04.09-13.12.18:575][ 22]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.04.09-13.12.18:575][ 22]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.04.09-13.12.18:578][ 22]AssetCheck: /Game/BP/TextinPut Validating asset
+[2025.04.09-13.12.22:290][251]LogContentBundle: [Dolby_Test(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.04.09-13.12.22:290][251]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' started...
+[2025.04.09-13.12.22:296][251]LogWorldPartition: Display: GenerateStreaming for 'Dolby_Test' took 6.228 ms (total: 541.429 ms)
+[2025.04.09-13.12.22:297][251]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.09-13.12.22:297][251]LogPlayLevel: Creating play world package: /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-13.12.22:306][251]LogPlayLevel: PIE: StaticDuplicateObject took: (0.009151s)
+[2025.04.09-13.12.22:306][251]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Map/Dolby_Test.Dolby_Test to /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test (0.009179s)
+[2025.04.09-13.12.22:326][251]LogUObjectHash: Compacting FUObjectHashTables data took   0.91ms
+[2025.04.09-13.12.22:332][251]LogChaosDD: Creating Chaos Debug Draw Scene for world Dolby_Test
+[2025.04.09-13.12.22:333][251]LogWorldPartition: ULevel::OnLevelLoaded(Dolby_Test)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.04.09-13.12.22:333][251]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.04.09-13.12.22:333][251]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.04.09-13.12.22:333][251]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.04.09-13.12.22:340][251]LogWorldPartition: Display: WorldPartition initialize took 6.685 ms (total: 1.59 sec)
+[2025.04.09-13.12.22:340][251]LogPlayLevel: PIE: World Init took: (0.007992s)
+[2025.04.09-13.12.22:340][251]LogAudio: Display: Creating Audio Device:                 Id: 72, Scope: Unique, Realtime: True
+[2025.04.09-13.12.22:340][251]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.09-13.12.22:340][251]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.09-13.12.22:340][251]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.09-13.12.22:340][251]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.09-13.12.22:340][251]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.09-13.12.22:340][251]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.09-13.12.22:340][251]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.09-13.12.22:340][251]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.09-13.12.22:340][251]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.09-13.12.22:340][251]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.09-13.12.22:340][251]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.09-13.12.22:342][251]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.09-13.12.22:400][251]LogAudioMixer: Display: Using Audio Hardware Device 스피커(2- Sound BlasterX G5)
+[2025.04.09-13.12.22:401][251]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.09-13.12.22:401][251]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.09-13.12.22:401][251]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.09-13.12.22:401][251]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=72
+[2025.04.09-13.12.22:401][251]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=72
+[2025.04.09-13.12.22:403][251]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=72
+[2025.04.09-13.12.22:403][251]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=72
+[2025.04.09-13.12.22:403][251]LogInit: FAudioDevice initialized with ID 72.
+[2025.04.09-13.12.22:403][251]LogAudio: Display: Audio Device (ID: 72) registered with world 'Dolby_Test'.
+[2025.04.09-13.12.22:404][251]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 72
+[2025.04.09-13.12.22:406][251]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.04.09-13.12.22:407][251]LogWorld: Bringing World /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test up for play (max tick rate 0) at 2025.04.09-22.12.22
+[2025.04.09-13.12.22:408][251]LogWorld: Bringing up level for play took: 0.001205
+[2025.04.09-13.12.22:410][251]LogOnline: OSS: Created online subsystem instance for: :Context_99
+[2025.04.09-13.12.22:416][251]LogStreaming: Display: FlushAsyncLoading(6217,6216,6215,6214,6213,6212,6211,6210,6209,6208,6207,6206,6205,6204,6203,6202,6201,6200,6199,6198,6197,6196,6195,6194,6193,6192,6191,6190,6189,6188,6187,6186,6185,6184,6183,6182,6181,6180,6179,6178,6176,6177,6172,6173,6174,6175,6167,6168,6169,6170,6171,6155,6156,6157,6158,6159,6160,6161,6162,6163,6164,6165,6166,6154,6152,6153,6146,6147,6148,6149,6150,6151,6141,6142,6143,6144,6145): 77 QueuedPackages, 0 AsyncPackages
+[2025.04.09-13.12.22:545][251]PIE: Server logged in
+[2025.04.09-13.12.22:546][251]PIE: Play in editor total start time 0.256 seconds.
+[2025.04.09-13.12.22:548][251]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.12.22:549][251]LogBlueprintUserMessages: [T_Triggrt1_C_UAID_9C6B000690FF075D02_1659193937] Text
+[2025.04.09-13.12.28:561][671]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.12.29:743][753]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.12.29:744][753]LogBlueprintUserMessages: [T_Triggrt1_C_UAID_9C6B000690FF075D02_1659193937] Text
+[2025.04.09-13.12.30:650][816]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.12.31:299][858]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.12.31:300][858]LogBlueprintUserMessages: [T_Triggrt1_C_UAID_9C6B000690FF075D02_1659193937] Text
+[2025.04.09-13.12.32:376][929]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.12.34:025][ 40]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.12.34:026][ 40]LogBlueprintUserMessages: [T_Triggrt1_C_UAID_9C6B000690FF075D02_1659193937] Text
+[2025.04.09-13.12.36:475][204]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.12.36:476][204]LogWorld: BeginTearingDown for /Game/Map/UEDPIE_0_Dolby_Test
+[2025.04.09-13.12.36:482][204]LogWorld: UWorld::CleanupWorld for Dolby_Test, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-13.12.36:482][204]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.12.36:483][204]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Map/UEDPIE_0_Dolby_Test.Dolby_Test
+[2025.04.09-13.12.36:487][204]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.09-13.12.36:490][204]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.12.36:511][204]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.04.09-13.12.36:511][204]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 72
+[2025.04.09-13.12.36:512][204]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=72
+[2025.04.09-13.12.36:513][204]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=72
+[2025.04.09-13.12.36:518][204]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.09-13.12.36:525][204]LogUObjectHash: Compacting FUObjectHashTables data took   1.26ms
+[2025.04.09-13.12.36:568][205]LogPlayLevel: Display: Destroying online subsystem :Context_99
+[2025.04.09-13.12.41:559][557]LogUObjectHash: Compacting FUObjectHashTables data took   0.89ms
+[2025.04.09-13.12.41:633][557]LogStall: Shutdown...
+[2025.04.09-13.12.41:633][557]LogStall: Shutdown complete.
+[2025.04.09-13.12.41:666][557]LogSlate: Window 'TextinPut' being destroyed
+[2025.04.09-13.12.41:764][557]LogWorld: UWorld::CleanupWorld for World_69, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-13.12.41:764][557]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.12.41:769][557]LogWorld: UWorld::CleanupWorld for World_68, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-13.12.41:769][557]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.12.41:840][557]LogSlate: Window 'MyProject - Unreal Editor' being destroyed
+[2025.04.09-13.12.42:021][557]LogUObjectHash: Compacting FUObjectHashTables data took   0.94ms
+[2025.04.09-13.12.42:051][558]Cmd: QUIT_EDITOR
+[2025.04.09-13.12.42:051][558]LogCore: Engine exit requested (reason: UUnrealEdEngine::CloseEditor())
+[2025.04.09-13.12.42:053][558]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2025.04.09-13.12.42:054][558]LogStaticMesh: Abandoning remaining async distance field tasks for shutdown
+[2025.04.09-13.12.42:054][558]LogStaticMesh: Abandoning remaining async card representation tasks for shutdown
+[2025.04.09-13.12.42:062][558]LogWorld: UWorld::CleanupWorld for Dolby_Test, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-13.12.42:062][558]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.12.42:062][558]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Map/Dolby_Test.Dolby_Test
+[2025.04.09-13.12.42:077][558]LogStylusInput: Shutting down StylusInput subsystem.
+[2025.04.09-13.12.42:077][558]LogLevelSequenceEditor: LevelSequenceEditor subsystem deinitialized.
+[2025.04.09-13.12.42:082][558]LogWorld: UWorld::CleanupWorld for World_11, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-13.12.42:082][558]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.12.42:085][558]LogWorld: UWorld::CleanupWorld for World_3, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-13.12.42:085][558]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.12.42:088][558]LogWorld: UWorld::CleanupWorld for World_2, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-13.12.42:088][558]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.12.42:090][558]LogWorld: UWorld::CleanupWorld for World_1, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-13.12.42:091][558]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.12.42:093][558]LogWorld: UWorld::CleanupWorld for World_0, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-13.12.42:093][558]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.12.42:096][558]LogWorld: UWorld::CleanupWorld for World_10, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-13.12.42:096][558]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.12.42:098][558]LogWorld: UWorld::CleanupWorld for World_7, bSessionEnded=true, bCleanupResources=true
+[2025.04.09-13.12.42:098][558]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.09-13.12.42:100][558]LogStudioTelemetry: Ended StudioTelemetry Session
+[2025.04.09-13.12.42:116][558]LogAnalytics: Display: [UEEditor.Rocket.Release] Destroying ET Analytics provider
+[2025.04.09-13.12.42:116][558]LogAnalytics: Display: [UEEditor.Rocket.Release] Ended ET Analytics provider session
+[2025.04.09-13.12.42:116][558]LogAnalytics: Display: [UEEditor.Rocket.Release] Destroyed ET Analytics provider
+[2025.04.09-13.12.43:048][558]LogAudio: Display: Beginning Audio Device Manager Shutdown (Module: AudioMixerXAudio2)...
+[2025.04.09-13.12.43:048][558]LogAudio: Display: Destroying 1 Remaining Audio Device(s)...
+[2025.04.09-13.12.43:048][558]LogAudio: Display: Audio Device unregistered from world 'Dolby_Test'.
+[2025.04.09-13.12.43:048][558]LogAudio: Display: Shutting down audio device while 1 references to it are still alive. For more information, compile with INSTRUMENT_AUDIODEVICE_HANDLES.
+[2025.04.09-13.12.43:048][558]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=1
+[2025.04.09-13.12.43:050][558]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=1
+[2025.04.09-13.12.43:058][558]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID -1
+[2025.04.09-13.12.43:058][558]LogAudio: Display: Audio Device Manager Shutdown
+[2025.04.09-13.12.43:064][558]LogWindowsTextInputMethodSystem: Activated input method: 한국어(대한민국) - Microsoft 입력기 (TSF IME).
+[2025.04.09-13.12.43:071][558]LogSlate: Slate User Destroyed.  User Index 0, Is Virtual User: 0
+[2025.04.09-13.12.43:072][558]LogExit: Preparing to exit.
+[2025.04.09-13.12.43:107][558]LogUObjectHash: Compacting FUObjectHashTables data took   0.96ms
+[2025.04.09-13.12.43:113][558]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.add_controls_for_selected_options' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-13.12.43:113][558]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.add_controls_for_selected' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-13.12.43:113][558]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_null_above_selected_PY.add_null_above_selected' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-13.12.43:113][558]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_rotation' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-13.12.43:113][558]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_all' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-13.12.43:113][558]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_x' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-13.12.43:113][558]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_y' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-13.12.43:113][558]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_z' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-13.12.43:113][558]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_rotation' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-13.12.43:113][558]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_scale' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-13.12.43:113][558]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.search_replace_name_dialog' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-13.12.43:113][558]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.search_replace_entry' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-13.12.43:113][558]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.add_prefix_dialog' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-13.12.43:113][558]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.add_prefix_entry' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-13.12.43:113][558]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.add_suffix_dialog' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-13.12.43:113][558]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.add_suffix_entry' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-13.12.43:113][558]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.do_rename_dialog' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-13.12.43:113][558]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.do_rename_entry' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-13.12.43:113][558]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/set_bone_reference_pose_PY.set_bone_reference_pose' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-13.12.43:113][558]LogPython: Display: Object '/ControlRig/Python/ControlRigWorkflows/workflow_fbik_import_ik_rig_PY.import_ik_rig_options' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-13.12.43:113][558]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.ControlOutputFormat' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2025.04.09-13.12.43:570][558]LogEditorDataStorage: Deinitializing
+[2025.04.09-13.12.43:697][558]LogDemo: Cleaned up 0 splitscreen connections, owner deletion: enabled
+[2025.04.09-13.12.43:712][558]LogExit: Editor shut down
+[2025.04.09-13.12.43:715][558]LogExit: Transaction tracking system shut down
+[2025.04.09-13.12.43:799][558]LogCore: Error: PropertyBag: Expecting RefCount to be zero on destructor, but it is 1.
+[2025.04.09-13.12.43:813][558]LogExit: Object subsystem successfully closed.
+[2025.04.09-13.12.43:846][558]LogShaderCompilers: Display: Shaders left to compile 0
+[2025.04.09-13.12.44:877][558]LogMemoryProfiler: Shutdown
+[2025.04.09-13.12.44:877][558]LogNetworkingProfiler: Shutdown
+[2025.04.09-13.12.44:877][558]LoadingProfiler: Shutdown
+[2025.04.09-13.12.44:877][558]LogTimingProfiler: Shutdown
+[2025.04.09-13.12.44:884][558]LogWwiseSoundEngine: Display: Unloading WwiseAuthoring
+[2025.04.09-13.12.44:898][558]LogWwiseNiagara: Shutting down default Niagara.
+[2025.04.09-13.12.45:193][558]LogLoad: Skipping reloading missing WwiseSoundEngine module: Exiting.
+[2025.04.09-13.12.45:203][558]LogAkAudio: Audiokinetic Audio Device terminated.
+[2025.04.09-13.12.45:203][558]LogWwiseConcurrency: Shutting down default Concurrency.
+[2025.04.09-13.12.45:203][558]LogWwiseProcessing: Shutting down default Processing.
+[2025.04.09-13.12.45:203][558]LogWwiseResourceLoader: Shutting down default Resource Loader.
+[2025.04.09-13.12.45:203][558]LogWwiseProjectDatabase: Shutting down default Project Database.
+[2025.04.09-13.12.45:203][558]LogWwiseResourceCooker: Shutting down default Resource Cooker.
+[2025.04.09-13.12.45:203][558]LogWwiseSoundEngine: Display: Unloading WwiseSoundEngine
+[2025.04.09-13.12.45:228][558]LogChaosDD: Chaos Debug Draw Shutdown
+[2025.04.09-13.12.45:228][558]LogStudioTelemetry: Display: Shutdown StudioTelemetry Module
+[2025.04.09-13.12.45:228][558]LogNFORDenoise: NFORDenoise function shutting down
+[2025.04.09-13.12.45:228][558]RenderDocPlugin: plugin has been unloaded.
+[2025.04.09-13.12.45:234][558]LogHttp: Warning: [FHttpManager::Shutdown] Unbinding delegates for 1 outstanding Http Requests:
+[2025.04.09-13.12.45:234][558]LogHttp: Warning: 	verb=[POST] url=[https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7B8FC85A9B-4437-18CE-EBDB-6496577395DF%7D&AppID=UEEditor.Rocket.Release&AppVersion=5.5.4-40574608%2B%2B%2BUE5%2BRelease-5.5&UserID=6715a4d5406098f31747a09855269478%7C447876d13c6a456983c9adcc6ec8fc90%7Ca860906c-152b-46ef-af3d-66977d27aa28&AppEnvironment=datacollector-binary&UploadType=eteventstream] refs=[2] status=Processing
+[2025.04.09-13.12.46:285][558]LogEOSSDK: FEOSSDKManager::Shutdown EOS_Shutdown Result=[EOS_Success]
+[2025.04.09-13.12.46:289][558]LogXGEController: Cleaning working directory: C:/Users/lbasiuml/AppData/Local/Temp/UnrealXGEWorkingDir/
+[2025.04.09-13.12.46:292][558]LogIris: FNetObjectFactoryRegistry::UnregisterFactory is unregistering factory: None name: NetActorFactory id: 0
+[2025.04.09-13.12.46:292][558]LogIris: FNetObjectFactoryRegistry::UnregisterFactory is unregistering factory: None name: NetSubObjectFactory id: 1
+[2025.04.09-13.12.46:292][558]LogPakFile: Destroying PakPlatformFile
+[2025.04.09-13.12.46:586][558]LogD3D12RHI: ~FD3D12DynamicRHI
+[2025.04.09-13.12.46:639][558]LogExit: Exiting.
+[2025.04.09-13.12.46:662][558]Log file closed, 04/09/25 22:12:46
