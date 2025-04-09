@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="154">
 	<SoundBanks>
-		<SoundBank Id="3157003241" Type="User" GUID="{94E985E5-D646-435E-BAF6-68B831F16BD0}" Language="SFX" Hash="{4415082A-A9C1-B65F-298E-56328903EEF2}">
+		<SoundBank Id="3157003241" Type="User" GUID="{94E985E5-D646-435E-BAF6-68B831F16BD0}" Language="SFX" Hash="{238B45B2-A84A-24D9-4303-C3B3C5AA94AF}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Test</ObjectPath>
 			<ShortName>Test</ShortName>
 			<Path>Test.bnk</Path>
@@ -17,7 +17,7 @@
 						<MediaRef Id="368586375"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="571290504" Name="Test_For_Circle" ObjectPath="\Events\Default Work Unit\Test_For_Circle" GUID="{E01B2A36-873D-498B-BE7C-CF08BD31945D}" MaxAttenuation="3000" DurationType="OneShot" DurationMin="0.66583335" DurationMax="0.66583335">
+				<Event Id="571290504" Name="Test_For_Circle" ObjectPath="\Events\Default Work Unit\Test_For_Circle" GUID="{E01B2A36-873D-498B-BE7C-CF08BD31945D}" MaxAttenuation="3000" DurationType="Infinite">
 					<MediaRefs>
 						<MediaRef Id="368586375"/>
 					</MediaRefs>
@@ -25,5 +25,5 @@
 			</Events>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{0A30C2C5-1B06-5277-5DF0-7E9D23BF3DF0}</FileHash>
+	<FileHash>{A5E4430B-CE2C-EFD8-4DCC-72A9F362DC91}</FileHash>
 </SoundBanksInfo>

@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{94E985E5-D646-435E-BAF6-68B831F16BD0}",
     "Language": "SFX",
-    "Hash": "{4415082A-A9C1-B65F-298E-56328903EEF2}",
+    "Hash": "{238B45B2-A84A-24D9-4303-C3B3C5AA94AF}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Test",
     "ShortName": "Test",
     "Path": "Test.bnk",
@@ -46,9 +46,7 @@
       "ObjectPath": "\\Events\\Default Work Unit\\Test_For_Circle",
       "GUID": "{E01B2A36-873D-498B-BE7C-CF08BD31945D}",
       "MaxAttenuation": "3000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.66583335",
-      "DurationMax": "0.66583335",
+      "DurationType": "Infinite",
       "MediaRefs": [
        {
         "Id": "368586375"
@@ -58,6 +56,6 @@
     ]
    }
   ],
-  "FileHash": "{2D72D4DF-AFAD-FF6B-47AA-CD73E6AB60B3}"
+  "FileHash": "{36B48EA5-0DE8-46B0-B309-4A7295C7D79F}"
  }
 }

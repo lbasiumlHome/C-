@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="154">
 	<SoundBanks>
-		<SoundBank Id="3157003241" Type="User" GUID="{94E985E5-D646-435E-BAF6-68B831F16BD0}" Language="SFX" Hash="{3A222A0F-3592-A4E7-D53C-E25ECB71B215}">
+		<SoundBank Id="3157003241" Type="User" GUID="{94E985E5-D646-435E-BAF6-68B831F16BD0}" Language="SFX" Hash="{A2048321-07B0-7C92-E027-FFD360A549CF}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Test</ObjectPath>
 			<ShortName>Test</ShortName>
 			<Path>Test.bnk</Path>
@@ -25,5 +25,5 @@
 			</Events>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{6BE1CBED-8AD0-23FB-F750-FF1ADDF9C041}</FileHash>
+	<FileHash>{7781F62E-4DA6-E743-3B1E-89CE542A4FE0}</FileHash>
 </SoundBanksInfo>

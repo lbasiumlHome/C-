@@ -160,13 +160,8 @@
 									<PointList>
 										<Point>
 											<XPos>0</XPos>
-											<YPos>100</YPos>
+											<YPos>-0</YPos>
 											<Flags>5</Flags>
-										</Point>
-										<Point>
-											<XPos>941.91623</XPos>
-											<YPos>0</YPos>
-											<Flags>0</Flags>
 										</Point>
 										<Point>
 											<XPos>3000</XPos>

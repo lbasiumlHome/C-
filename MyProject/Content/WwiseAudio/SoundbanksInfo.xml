@@ -24,7 +24,7 @@
 				<Bus Id="3803692087" Name="Master Audio Bus" ObjectPath="\Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus" GUID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}"/>
 			</Busses>
 		</SoundBank>
-		<SoundBank Id="3157003241" Type="User" GUID="{94E985E5-D646-435E-BAF6-68B831F16BD0}" Language="SFX" Hash="{3A222A0F-3592-A4E7-D53C-E25ECB71B215}">
+		<SoundBank Id="3157003241" Type="User" GUID="{94E985E5-D646-435E-BAF6-68B831F16BD0}" Language="SFX" Hash="{A2048321-07B0-7C92-E027-FFD360A549CF}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Test</ObjectPath>
 			<ShortName>Test</ShortName>
 			<Path>Test.bnk</Path>
@@ -48,5 +48,5 @@
 			</Events>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{B2208807-BE3A-489F-4DB6-479A05BA1CCA}</FileHash>
+	<FileHash>{CACAFB39-AB07-3874-1C3D-222C69B42D49}</FileHash>
 </SoundBanksInfo>
