@@ -14,6 +14,8 @@ namespace AK
     namespace EVENTS
     {
         static const AkUniqueID TEST_01 = 3020476437U;
+        static const AkUniqueID TEST_01_MONO = 3403728749U;
+        static const AkUniqueID TEST_CRICLE_SINE = 1806806182U;
         static const AkUniqueID TEST_FOR_CIRCLE = 571290504U;
     } // namespace EVENTS
 
@@ -25,7 +27,11 @@ namespace AK
 
     namespace BUSSES
     {
-        static const AkUniqueID DOLBY_TOTAL = 2946485050U;
+        static const AkUniqueID DOLBY_7_1_4 = 227275630U;
+        static const AkUniqueID DOLBY_AUDIO_OBJECT = 4206531152U;
+        static const AkUniqueID DOLBY_SAME_MAIN_MIX = 1812110721U;
+        static const AkUniqueID DOLBY_SAME_PARENT = 3242793365U;
+        static const AkUniqueID DOLBY_SAME_PASSTHROUGH = 1152295801U;
         static const AkUniqueID MASTER_AUDIO_BUS = 3803692087U;
     } // namespace BUSSES
 

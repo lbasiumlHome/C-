@@ -1,7 +1,13 @@
 Event	ID	Name			Wwise Object Path	Notes
 	571290504	Test_For_Circle			\Default Work Unit\Test_For_Circle	
+	1806806182	Test_Cricle_Sine			\Default Work Unit\Test_Cricle_Sine	
 	3020476437	Test_01			\Default Work Unit\Test_01	
+	3403728749	Test_01_Mono			\Default Work Unit\Test_01_Mono	
+
+Source plug-ins	ID	Name	Type		Wwise Object Path	Notes
+	452871954	Sine	Wwise Sine		\Actor-Mixer Hierarchy\Default Work Unit\Test_Cricle_Sine\New Sound SFX\Sine	
 
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	368586375	Sound_Test_Numbering_01	J:\Personal\Dolby_02\Dolby04\Dolby04\MyProject\MyProject_WwiseProject\.cache\B6\{B601A3C4-FB69-9F66-B08D-9CD0C7B1B9BF}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Test_01\Sound_Test_Numbering_01		127936
+	568386698	Sound_Test_Numbering_01_Mono	J:\Personal\Dolby_02\Dolby04\Dolby04\MyProject\MyProject_WwiseProject\.cache\DB\{DBE616D3-D215-74F2-36A9-6D81A0A6E105}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Test_01_Mono\Sound_Test_Numbering_01_Mono		64016
 

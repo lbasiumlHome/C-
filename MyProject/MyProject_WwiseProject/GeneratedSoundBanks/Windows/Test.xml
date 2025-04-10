@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="154">
 	<SoundBanks>
-		<SoundBank Id="3157003241" Type="User" GUID="{94E985E5-D646-435E-BAF6-68B831F16BD0}" Language="SFX" Hash="{238B45B2-A84A-24D9-4303-C3B3C5AA94AF}">
+		<SoundBank Id="3157003241" Type="User" GUID="{94E985E5-D646-435E-BAF6-68B831F16BD0}" Language="SFX" Hash="{14A16497-EEDE-D85D-BE3F-82F921DBFAE8}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Test</ObjectPath>
 			<ShortName>Test</ShortName>
 			<Path>Test.bnk</Path>
@@ -10,12 +10,33 @@
 					<ShortName>Sound_Test_Numbering_01.wav</ShortName>
 					<CachePath>B6/{B601A3C4-FB69-9F66-B08D-9CD0C7B1B9BF}.wem</CachePath>
 				</File>
+				<File Id="568386698" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Sound_Test_Numbering_01_Mono.wav</ShortName>
+					<CachePath>DB/{DBE616D3-D215-74F2-36A9-6D81A0A6E105}.wem</CachePath>
+				</File>
 			</Media>
+			<Plugins>
+				<Custom>
+					<Plugin Id="452871954" Name="Sine" ObjectPath="\Actor-Mixer Hierarchy\Default Work Unit\Test_Cricle_Sine\New Sound SFX\Sine" GUID="{7E2C8370-4DC1-4B9B-93DB-92B2D574BC1B}" LibName="Wwise Sine" LibId="6553602"/>
+				</Custom>
+			</Plugins>
 			<Events>
 				<Event Id="3020476437" Name="Test_01" ObjectPath="\Events\Default Work Unit\Test_01" GUID="{9A5FCC65-060A-49E4-A5BA-2904BC823794}" MaxAttenuation="3000" DurationType="OneShot" DurationMin="0.66583335" DurationMax="0.66583335">
 					<MediaRefs>
 						<MediaRef Id="368586375"/>
 					</MediaRefs>
+				</Event>
+				<Event Id="3403728749" Name="Test_01_Mono" ObjectPath="\Events\Default Work Unit\Test_01_Mono" GUID="{ABA0B0EF-3DEE-4EDB-8504-24E3D973A07B}" MaxAttenuation="3000" DurationType="OneShot" DurationMin="0.66583335" DurationMax="0.66583335">
+					<MediaRefs>
+						<MediaRef Id="568386698"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="1806806182" Name="Test_Cricle_Sine" ObjectPath="\Events\Default Work Unit\Test_Cricle_Sine" GUID="{6257F5FC-FAA8-48FB-9985-5A63407D3B13}" MaxAttenuation="3000" DurationType="Infinite">
+					<PluginRefs>
+						<Custom>
+							<PluginRef Id="452871954"/>
+						</Custom>
+					</PluginRefs>
 				</Event>
 				<Event Id="571290504" Name="Test_For_Circle" ObjectPath="\Events\Default Work Unit\Test_For_Circle" GUID="{E01B2A36-873D-498B-BE7C-CF08BD31945D}" MaxAttenuation="3000" DurationType="Infinite">
 					<MediaRefs>
@@ -25,5 +46,5 @@
 			</Events>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{A5E4430B-CE2C-EFD8-4DCC-72A9F362DC91}</FileHash>
+	<FileHash>{AA7E1ADE-2741-E827-F7DE-62BD35F2A0A5}</FileHash>
 </SoundBanksInfo>

@@ -25,6 +25,28 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Test_Cricle_Sine" ID="{6257F5FC-FAA8-48FB-9985-5A63407D3B13}">
+					<ChildrenList>
+						<Action Name="" ID="{DF64588C-DF9A-4360-B554-1E0C75ABEB13}" ShortID="405901176">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Test_Cricle_Sine" ID="{74A4A344-1098-4407-B4C6-DD9B5AEDC168}" WorkUnitID="{5B443A29-5340-4BE6-A73F-790B11AE3DDD}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Test_01_Mono" ID="{ABA0B0EF-3DEE-4EDB-8504-24E3D973A07B}">
+					<ChildrenList>
+						<Action Name="" ID="{EE3CC8CE-8534-467A-A1B1-9B8EDCAE9799}" ShortID="579301867">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Test_01_Mono" ID="{5C08C7DE-3C87-4BCA-B54C-D622381CE13C}" WorkUnitID="{5B443A29-5340-4BE6-A73F-790B11AE3DDD}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

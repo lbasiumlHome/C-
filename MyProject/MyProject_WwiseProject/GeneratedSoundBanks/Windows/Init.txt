@@ -1,6 +1,10 @@
 Audio Bus	ID	Name			Wwise Object Path	Notes
-	2946485050	Dolby_Total			\Default Work Unit\Master Audio Bus\Dolby_Total	
+	227275630	Dolby_7_1_4			\Default Work Unit\Master Audio Bus\Dolby_Same_Main_Mix\Dolby_7_1_4	
+	1152295801	Dolby_Same_Passthrough			\Default Work Unit\Master Audio Bus\Dolby_Same_Main_Mix\Dolby_Same_Passthrough	
+	1812110721	Dolby_Same_Main_Mix			\Default Work Unit\Master Audio Bus\Dolby_Same_Main_Mix	
+	3242793365	Dolby_Same_Parent			\Default Work Unit\Master Audio Bus\Dolby_Same_Main_Mix\Dolby_Same_Parent	
 	3803692087	Master Audio Bus			\Default Work Unit\Master Audio Bus	
+	4206531152	Dolby_Audio_Object			\Default Work Unit\Master Audio Bus\Dolby_Same_Main_Mix\Dolby_Audio_Object	
 
 Audio Devices	ID	Name	Type				Notes
 	2317455096	No_Output	No Output			

@@ -18,7 +18,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{5A5EA046-D9BA-2DEF-EC64-C5FD7FE07805}",
+    "Hash": "{CAEC751A-A11D-D405-2C24-7EEFCE086AB6}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -44,16 +44,40 @@
     },
     "Busses": [
      {
-      "Id": "2946485050",
-      "Name": "Dolby_Total",
-      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Dolby_Total",
+      "Id": "227275630",
+      "Name": "Dolby_7_1_4",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Dolby_Same_Main_Mix\\Dolby_7_1_4",
+      "GUID": "{B25AA20A-CAD3-46C1-A629-7194BC3C4771}"
+     },
+     {
+      "Id": "1152295801",
+      "Name": "Dolby_Same_Passthrough",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Dolby_Same_Main_Mix\\Dolby_Same_Passthrough",
+      "GUID": "{8A496263-95DF-4B24-8BD0-B2C386FE571F}"
+     },
+     {
+      "Id": "1812110721",
+      "Name": "Dolby_Same_Main_Mix",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Dolby_Same_Main_Mix",
       "GUID": "{886A7001-B351-49E5-91E4-B4C1E99569D8}"
+     },
+     {
+      "Id": "3242793365",
+      "Name": "Dolby_Same_Parent",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Dolby_Same_Main_Mix\\Dolby_Same_Parent",
+      "GUID": "{6A5670C2-AC7D-4145-ACB6-145F0F228EFB}"
      },
      {
       "Id": "3803692087",
       "Name": "Master Audio Bus",
       "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus",
       "GUID": "{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}"
+     },
+     {
+      "Id": "4206531152",
+      "Name": "Dolby_Audio_Object",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Dolby_Same_Main_Mix\\Dolby_Audio_Object",
+      "GUID": "{7BB74AC4-9CEB-44C0-8C76-A2DD99C46A15}"
      }
     ]
    },
@@ -62,7 +86,7 @@
     "Type": "User",
     "GUID": "{94E985E5-D646-435E-BAF6-68B831F16BD0}",
     "Language": "SFX",
-    "Hash": "{238B45B2-A84A-24D9-4303-C3B3C5AA94AF}",
+    "Hash": "{14A16497-EEDE-D85D-BE3F-82F921DBFAE8}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Test",
     "ShortName": "Test",
     "Path": "Test.bnk",
@@ -74,8 +98,28 @@
       "Location": "Memory",
       "ShortName": "Sound_Test_Numbering_01.wav",
       "CachePath": "B6/{B601A3C4-FB69-9F66-B08D-9CD0C7B1B9BF}.wem"
+     },
+     {
+      "Id": "568386698",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Sound_Test_Numbering_01_Mono.wav",
+      "CachePath": "DB/{DBE616D3-D215-74F2-36A9-6D81A0A6E105}.wem"
      }
     ],
+    "Plugins": {
+     "Custom": [
+      {
+       "Id": "452871954",
+       "Name": "Sine",
+       "ObjectPath": "\\Actor-Mixer Hierarchy\\Default Work Unit\\Test_Cricle_Sine\\New Sound SFX\\Sine",
+       "GUID": "{7E2C8370-4DC1-4B9B-93DB-92B2D574BC1B}",
+       "LibName": "Wwise Sine",
+       "LibId": "6553602"
+      }
+     ]
+    },
     "Events": [
      {
       "Id": "3020476437",
@@ -93,6 +137,36 @@
       ]
      },
      {
+      "Id": "3403728749",
+      "Name": "Test_01_Mono",
+      "ObjectPath": "\\Events\\Default Work Unit\\Test_01_Mono",
+      "GUID": "{ABA0B0EF-3DEE-4EDB-8504-24E3D973A07B}",
+      "MaxAttenuation": "3000",
+      "DurationType": "OneShot",
+      "DurationMin": "0.66583335",
+      "DurationMax": "0.66583335",
+      "MediaRefs": [
+       {
+        "Id": "568386698"
+       }
+      ]
+     },
+     {
+      "Id": "1806806182",
+      "Name": "Test_Cricle_Sine",
+      "ObjectPath": "\\Events\\Default Work Unit\\Test_Cricle_Sine",
+      "GUID": "{6257F5FC-FAA8-48FB-9985-5A63407D3B13}",
+      "MaxAttenuation": "3000",
+      "DurationType": "Infinite",
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "452871954"
+        }
+       ]
+      }
+     },
+     {
       "Id": "571290504",
       "Name": "Test_For_Circle",
       "ObjectPath": "\\Events\\Default Work Unit\\Test_For_Circle",
@@ -108,6 +182,6 @@
     ]
    }
   ],
-  "FileHash": "{4C2A2DE5-ED6D-D6EC-C871-F72DAC00D0DB}"
+  "FileHash": "{60610ECD-52BA-BB0D-C74F-C9FD32C43C84}"
  }
 }

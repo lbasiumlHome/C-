@@ -10,7 +10,45 @@
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<Bus Name="Dolby_Total" ID="{886A7001-B351-49E5-91E4-B4C1E99569D8}"/>
+						<Bus Name="Dolby_Same_Main_Mix" ID="{886A7001-B351-49E5-91E4-B4C1E99569D8}">
+							<PropertyList>
+								<Property Name="BusChannelConfig" Type="int32">
+									<ValueList>
+										<Value>3584</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Bus Name="Dolby_Audio_Object" ID="{7BB74AC4-9CEB-44C0-8C76-A2DD99C46A15}">
+									<PropertyList>
+										<Property Name="BusChannelConfig" Type="int32">
+											<ValueList>
+												<Value>768</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+								</Bus>
+								<Bus Name="Dolby_Same_Passthrough" ID="{8A496263-95DF-4B24-8BD0-B2C386FE571F}">
+									<PropertyList>
+										<Property Name="BusChannelConfig" Type="int32">
+											<ValueList>
+												<Value>3840</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+								</Bus>
+								<Bus Name="Dolby_Same_Parent" ID="{6A5670C2-AC7D-4145-ACB6-145F0F228EFB}"/>
+								<Bus Name="Dolby_7_1_4" ID="{B25AA20A-CAD3-46C1-A629-7194BC3C4771}">
+									<PropertyList>
+										<Property Name="BusChannelConfig" Type="int32">
+											<ValueList>
+												<Value>761524492</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+								</Bus>
+							</ChildrenList>
+						</Bus>
 					</ChildrenList>
 				</Bus>
 			</ChildrenList>
